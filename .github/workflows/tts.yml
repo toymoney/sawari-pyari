@@ -2,7 +2,7 @@ name: hindi-voice
 on:
   push:
     branches: [reels]
-    paths: ["tts/lines.txt", "tts/parler.py"]
+    paths: ["tts/lines.txt", "tts/parler.py", ".github/workflows/tts.yml"]
   workflow_dispatch:
 permissions:
   contents: write
@@ -17,8 +17,9 @@ jobs:
         with: { python-version: "3.11" }
       - name: Install Indic Parler-TTS (Apache-2.0)
         run: |
-          pip install --index-url https://download.pytorch.org/whl/cpu torch
           pip install git+https://github.com/huggingface/parler-tts.git soundfile
+          pip install --force-reinstall --no-deps --index-url https://download.pytorch.org/whl/cpu torch==2.5.1 torchaudio==2.5.1
+          python -c "import torch, torchaudio; print(torch.__version__, torchaudio.__version__)"
       - name: Make Hindi voice-over
         run: |
           rm -rf tts/out && mkdir -p tts/out
