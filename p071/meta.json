@@ -1,0 +1,24 @@
+{
+ "cat": "quote",
+ "slides": [
+  {
+   "kind": "quote",
+   "emoji": "🐢",
+   "a": "कछुआ धीरे चलता है,",
+   "b": "पर पूरी पृथ्वी उसी पर टिकी है।"
+  }
+ ],
+ "caption": "कछुआ धीरे चलता है, पर पूरी पृथ्वी उसी पर टिकी है।\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n\n💬 इस सवारी के बारे में और क्या जानते हैं? कमेंट करें 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #reelsindia",
+ "hook": "कछुआ धीरे चलता है,",
+ "files": [
+  "s1.jpg"
+ ],
+ "slot": {
+  "id": "p071",
+  "when": "2027-01-11T15:00:00+05:30",
+  "type": "post",
+  "idx": 71,
+  "day": 11,
+  "date": "2027-01-11"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "cat": "sawari",
+ "slides": [
+  {
+   "kind": "title",
+   "tag": "Shivaa · Maa Kali · Maa Chamunda",
+   "emoji": "🦊",
+   "h": "Maa Kali · Maa Chamunda ने <b>Jackal</b> को ही क्यों चुना?",
+   "s": "कथा जानने के लिए स्वाइप करें →",
+   "swipe": true
+  },
+  {
+   "kind": "story",
+   "k": "Shivaa की कथा",
+   "p": "Jackals, called shivaa, roam with Maa Kali on the cremation ground where fear ends. Her jackals are the first to sense danger in the night.",
+   "swipe": true
+  },
+  {
+   "kind": "guard",
+   "emoji": "🦊",
+   "k": "मान्यता है कि...",
+   "p1": "It removes deep fear and hidden negativity.",
+   "p2": "It protects in dark times and lonely places.",
+   "mantra": "ॐ क्रीं कालिकायै नमः",
+   "note": "कथाओं और लोक-मान्यताओं पर आधारित",
+   "swipe": true
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "caption": "🦊 Why did Maa Kali · Maa Chamunda choose the Jackal? | Shivaa\n\nJackals, called shivaa, roam with Maa Kali on the cremation ground where fear ends. Her jackals are the first to sense danger in the night.\n\n✦ It removes deep fear and hidden negativity.\n✦ It protects in dark times and lonely places.\n\n(कथाओं और मान्यताओं पर आधारित)\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n🛕 3D सवारी मूर्ति · ब्लैक या व्हाइट · फ्री डिलीवरी\n✨ मंत्रित सवारी: बेस पर मंत्र “ॐ क्रीं कालिकायै नमः” + आपके नाम-गोत्र से 108 जाप\n\n💬 किसे भेजेंगे ये कथा? टैग करें 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #reelsindia",
+ "hook": "Maa Kali · Maa Chamunda ने Jackal को ही क्यों चुना?",
+ "files": [
+  "s1.jpg",
+  "s2.jpg",
+  "s3.jpg",
+  "s4.jpg"
+ ],
+ "slot": {
+  "id": "p033",
+  "when": "2027-01-08T07:30:00+05:30",
+  "type": "post",
+  "idx": 33,
+  "day": 8,
+  "date": "2027-01-08"
+ }
+}

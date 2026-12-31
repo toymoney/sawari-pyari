@@ -1,0 +1,48 @@
+{
+ "cat": "sawari",
+ "slides": [
+  {
+   "kind": "title",
+   "tag": "Kaka · Shani Dev",
+   "emoji": "🐦‍⬛",
+   "h": "Shani Dev ने <b>Crow</b> को ही क्यों चुना?",
+   "s": "कथा जानने के लिए स्वाइप करें →",
+   "swipe": true
+  },
+  {
+   "kind": "story",
+   "k": "Kaka की कथा",
+   "p": "Shani, son of Surya and Chhaya, rides the crow. On Saturdays and in Pitru Paksha food is offered to crows, believed to carry it to the ancestors and to Shani.",
+   "swipe": true
+  },
+  {
+   "kind": "guard",
+   "emoji": "🐦‍⬛",
+   "k": "मान्यता है कि...",
+   "p1": "Honouring Shani's crow softens Sade Sati and long delays.",
+   "p2": "It turns karmic debts and court cases toward a fair end.",
+   "mantra": "ॐ शं शनैश्चराय नमः",
+   "note": "कथाओं और लोक-मान्यताओं पर आधारित",
+   "swipe": true
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "caption": "🐦‍⬛ Why did Shani Dev choose the Crow? | Kaka\n\nShani, son of Surya and Chhaya, rides the crow. On Saturdays and in Pitru Paksha food is offered to crows, believed to carry it to the ancestors and to Shani.\n\n✦ Honouring Shani's crow softens Sade Sati and long delays.\n✦ It turns karmic debts and court cases toward a fair end.\n\n(कथाओं और मान्यताओं पर आधारित)\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n🛕 3D सवारी मूर्ति · ब्लैक या व्हाइट · फ्री डिलीवरी\n✨ मंत्रित सवारी: बेस पर मंत्र “ॐ शं शनैश्चराय नमः” + आपके नाम-गोत्र से 108 जाप\n\n💬 इस सवारी के बारे में और क्या जानते हैं? कमेंट करें 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #explorepage",
+ "hook": "Shani Dev ने Crow को ही क्यों चुना?",
+ "files": [
+  "s1.jpg",
+  "s2.jpg",
+  "s3.jpg",
+  "s4.jpg"
+ ],
+ "slot": {
+  "id": "p016",
+  "when": "2027-01-05T11:00:00+05:30",
+  "type": "post",
+  "idx": 16,
+  "day": 5,
+  "date": "2027-01-05"
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "quote",
+ "slides": [
+  {
+   "kind": "quote",
+   "emoji": "🐭",
+   "a": "गणेश जी ने चूहा चुना,",
+   "b": "ताकि कोई छोटा न समझे ख़ुद को।"
+  }
+ ],
+ "caption": "गणेश जी ने चूहा चुना, ताकि कोई छोटा न समझे ख़ुद को।\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n\n💬 इस सवारी के बारे में और क्या जानते हैं? कमेंट करें 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #explorepage",
+ "hook": "गणेश जी ने चूहा चुना,",
+ "files": [
+  "s1.jpg"
+ ],
+ "slot": {
+  "id": "p026",
+  "when": "2027-01-06T22:00:00+05:30",
+  "type": "post",
+  "idx": 26,
+  "day": 6,
+  "date": "2027-01-06"
+ }
+}

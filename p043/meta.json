@@ -1,0 +1,48 @@
+{
+ "cat": "sawari",
+ "slides": [
+  {
+   "kind": "title",
+   "tag": "Kamadhenu · Kamadhenu · Gopala Krishna",
+   "emoji": "🐄",
+   "h": "Kamadhenu · Gopala Krishna ने <b>Cow</b> को ही क्यों चुना?",
+   "s": "कथा जानने के लिए स्वाइप करें →",
+   "swipe": true
+  },
+  {
+   "kind": "story",
+   "k": "Kamadhenu की कथा",
+   "p": "Kamadhenu, the wish-fulfilling cow, rose from the churning of the ocean. Krishna grew up as Gopala among the cows of Vrindavan and lifted Govardhan to protect them.",
+   "swipe": true
+  },
+  {
+   "kind": "guard",
+   "emoji": "🐄",
+   "k": "मान्यता है कि...",
+   "p1": "It fulfils wishes and fills the home with plenty.",
+   "p2": "It brings motherly care and healing.",
+   "mantra": "ॐ सुरभ्यै नमः",
+   "note": "कथाओं और लोक-मान्यताओं पर आधारित",
+   "swipe": true
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "caption": "🐄 Why did Kamadhenu · Gopala Krishna choose the Cow? | Kamadhenu\n\nKamadhenu, the wish-fulfilling cow, rose from the churning of the ocean. Krishna grew up as Gopala among the cows of Vrindavan and lifted Govardhan to protect them.\n\n✦ It fulfils wishes and fills the home with plenty.\n✦ It brings motherly care and healing.\n\n(कथाओं और मान्यताओं पर आधारित)\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n🛕 3D सवारी मूर्ति · ब्लैक या व्हाइट · फ्री डिलीवरी\n✨ मंत्रित सवारी: बेस पर मंत्र “ॐ सुरभ्यै नमः” + आपके नाम-गोत्र से 108 जाप\n\n💬 किसे भेजेंगे ये कथा? टैग करें 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #reelsindia",
+ "hook": "Kamadhenu · Gopala Krishna ने Cow को ही क्यों चुना?",
+ "files": [
+  "s1.jpg",
+  "s2.jpg",
+  "s3.jpg",
+  "s4.jpg"
+ ],
+ "slot": {
+  "id": "p043",
+  "when": "2027-01-08T23:00:00+05:30",
+  "type": "post",
+  "idx": 43,
+  "day": 8,
+  "date": "2027-01-08"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "cat": "sawari",
+ "slides": [
+  {
+   "kind": "title",
+   "tag": "Ashvamedha · Lav and Kush",
+   "emoji": "🐎",
+   "h": "Lav and Kush ने <b>Yagna horse</b> को ही क्यों चुना?",
+   "s": "कथा जानने के लिए स्वाइप करें →",
+   "swipe": true
+  },
+  {
+   "kind": "story",
+   "k": "Ashvamedha की कथा",
+   "p": "When Rama's Ashvamedha horse reached Valmiki's ashram, the young twins Lav and Kush caught it and held off Rama's army — until they learned they were his sons.",
+   "swipe": true
+  },
+  {
+   "kind": "guard",
+   "emoji": "🐎",
+   "k": "मान्यता है कि...",
+   "p1": "It gives children courage and talent.",
+   "p2": "It brings victory to the young and new.",
+   "mantra": "ॐ श्री रामाय नमः",
+   "note": "कथाओं और लोक-मान्यताओं पर आधारित",
+   "swipe": true
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "caption": "🐎 Why did Lav and Kush choose the Yagna horse? | Ashvamedha\n\nWhen Rama's Ashvamedha horse reached Valmiki's ashram, the young twins Lav and Kush caught it and held off Rama's army — until they learned they were his sons.\n\n✦ It gives children courage and talent.\n✦ It brings victory to the young and new.\n\n(कथाओं और मान्यताओं पर आधारित)\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n🛕 3D सवारी मूर्ति · ब्लैक या व्हाइट · फ्री डिलीवरी\n✨ मंत्रित सवारी: बेस पर मंत्र “ॐ श्री रामाय नमः” + आपके नाम-गोत्र से 108 जाप\n\n💬 इस सवारी के बारे में और क्या जानते हैं? कमेंट करें 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #reelsindia",
+ "hook": "Lav and Kush ने Yagna horse को ही क्यों चुना?",
+ "files": [
+  "s1.jpg",
+  "s2.jpg",
+  "s3.jpg",
+  "s4.jpg"
+ ],
+ "slot": {
+  "id": "p081",
+  "when": "2027-01-12T13:30:00+05:30",
+  "type": "post",
+  "idx": 81,
+  "day": 12,
+  "date": "2027-01-12"
+ }
+}

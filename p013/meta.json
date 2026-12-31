@@ -1,0 +1,48 @@
+{
+ "cat": "sawari",
+ "slides": [
+  {
+   "kind": "title",
+   "tag": "Gaja · Maa Gajalakshmi",
+   "emoji": "🐘",
+   "h": "Maa Gajalakshmi ने <b>Gajalakshmi's elephants</b> को ही क्यों चुना?",
+   "s": "कथा जानने के लिए स्वाइप करें →",
+   "swipe": true
+  },
+  {
+   "kind": "story",
+   "k": "Gaja की कथा",
+   "p": "When Lakshmi rose from the ocean seated on a lotus, the elephants of the directions bathed her with water from golden pots — the Gajalakshmi painted over doorways across India.",
+   "swipe": true
+  },
+  {
+   "kind": "guard",
+   "emoji": "🐘",
+   "k": "मान्यता है कि...",
+   "p1": "Royal abundance: the elephants pour blessings into your home.",
+   "p2": "They guard the doorway so prosperity stays.",
+   "mantra": "ॐ श्रीं गजलक्ष्म्यै नमः",
+   "note": "कथाओं और लोक-मान्यताओं पर आधारित",
+   "swipe": true
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "caption": "🐘 Why did Maa Gajalakshmi choose the Gajalakshmi's elephants? | Gaja\n\nWhen Lakshmi rose from the ocean seated on a lotus, the elephants of the directions bathed her with water from golden pots — the Gajalakshmi painted over doorways across India.\n\n✦ Royal abundance: the elephants pour blessings into your home.\n✦ They guard the doorway so prosperity stays.\n\n(कथाओं और मान्यताओं पर आधारित)\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n🛕 3D सवारी मूर्ति · ब्लैक या व्हाइट · फ्री डिलीवरी\n✨ मंत्रित सवारी: बेस पर मंत्र “ॐ श्रीं गजलक्ष्म्यै नमः” + आपके नाम-गोत्र से 108 जाप\n\n💬 किसे भेजेंगे ये कथा? टैग करें 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #reelsindia",
+ "hook": "Maa Gajalakshmi ने Gajalakshmi's elephants को ही क्यों चुना?",
+ "files": [
+  "s1.jpg",
+  "s2.jpg",
+  "s3.jpg",
+  "s4.jpg"
+ ],
+ "slot": {
+  "id": "p013",
+  "when": "2027-01-04T19:15:00+05:30",
+  "type": "post",
+  "idx": 13,
+  "day": 4,
+  "date": "2027-01-04"
+ }
+}

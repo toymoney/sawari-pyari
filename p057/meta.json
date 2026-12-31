@@ -1,0 +1,48 @@
+{
+ "cat": "sawari",
+ "slides": [
+  {
+   "kind": "title",
+   "tag": "Nakula · Kubera Dev",
+   "emoji": "🦦",
+   "h": "Kubera Dev ने <b>Mongoose</b> को ही क्यों चुना?",
+   "s": "कथा जानने के लिए स्वाइप करें →",
+   "swipe": true
+  },
+  {
+   "kind": "story",
+   "k": "Nakula की कथा",
+   "p": "Kubera, treasurer of the Devtas, holds a mongoose that spits out jewels. The mongoose, enemy of snakes, guards buried treasure.",
+   "swipe": true
+  },
+  {
+   "kind": "guard",
+   "emoji": "🦦",
+   "k": "मान्यता है कि...",
+   "p1": "It guards savings from the snakes in the grass.",
+   "p2": "It grows stored wealth and investments.",
+   "mantra": "ॐ कुबेराय नमः",
+   "note": "कथाओं और लोक-मान्यताओं पर आधारित",
+   "swipe": true
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "caption": "🦦 Why did Kubera Dev choose the Mongoose? | Nakula\n\nKubera, treasurer of the Devtas, holds a mongoose that spits out jewels. The mongoose, enemy of snakes, guards buried treasure.\n\n✦ It guards savings from the snakes in the grass.\n✦ It grows stored wealth and investments.\n\n(कथाओं और मान्यताओं पर आधारित)\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n🛕 3D सवारी मूर्ति · ब्लैक या व्हाइट · फ्री डिलीवरी\n✨ मंत्रित सवारी: बेस पर मंत्र “ॐ कुबेराय नमः” + आपके नाम-गोत्र से 108 जाप\n\n💬 अपनी सवारी कमेंट में लिखिए 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #reelsindia",
+ "hook": "Kubera Dev ने Mongoose को ही क्यों चुना?",
+ "files": [
+  "s1.jpg",
+  "s2.jpg",
+  "s3.jpg",
+  "s4.jpg"
+ ],
+ "slot": {
+  "id": "p057",
+  "when": "2027-01-10T10:15:00+05:30",
+  "type": "post",
+  "idx": 57,
+  "day": 10,
+  "date": "2027-01-10"
+ }
+}

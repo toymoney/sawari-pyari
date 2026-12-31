@@ -1,0 +1,48 @@
+{
+ "cat": "sawari",
+ "slides": [
+  {
+   "kind": "title",
+   "tag": "Dharma's dog · Yudhishthira",
+   "emoji": "🐕",
+   "h": "Yudhishthira ने <b>Loyal dog</b> को ही क्यों चुना?",
+   "s": "कथा जानने के लिए स्वाइप करें →",
+   "swipe": true
+  },
+  {
+   "kind": "story",
+   "k": "Dharma's dog की कथा",
+   "p": "On his last journey to heaven, Yudhishthira refused to enter without the dog that had followed him all the way. The dog revealed himself as Dharma — loyalty itself.",
+   "swipe": true
+  },
+  {
+   "kind": "guard",
+   "emoji": "🐕",
+   "k": "मान्यता है कि...",
+   "p1": "It brings loyal friends and partners.",
+   "p2": "It protects those who stay true to their word.",
+   "mantra": "ॐ धर्माय नमः",
+   "note": "कथाओं और लोक-मान्यताओं पर आधारित",
+   "swipe": true
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "caption": "🐕 Why did Yudhishthira choose the Loyal dog? | Dharma's dog\n\nOn his last journey to heaven, Yudhishthira refused to enter without the dog that had followed him all the way. The dog revealed himself as Dharma — loyalty itself.\n\n✦ It brings loyal friends and partners.\n✦ It protects those who stay true to their word.\n\n(कथाओं और मान्यताओं पर आधारित)\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n🛕 3D सवारी मूर्ति · ब्लैक या व्हाइट · फ्री डिलीवरी\n✨ मंत्रित सवारी: बेस पर मंत्र “ॐ धर्माय नमः” + आपके नाम-गोत्र से 108 जाप\n\n💬 अपनी सवारी कमेंट में लिखिए 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #reelsindia",
+ "hook": "Yudhishthira ने Loyal dog को ही क्यों चुना?",
+ "files": [
+  "s1.jpg",
+  "s2.jpg",
+  "s3.jpg",
+  "s4.jpg"
+ ],
+ "slot": {
+  "id": "p067",
+  "when": "2027-01-11T09:15:00+05:30",
+  "type": "post",
+  "idx": 67,
+  "day": 11,
+  "date": "2027-01-11"
+ }
+}

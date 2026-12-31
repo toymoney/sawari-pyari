@@ -1,0 +1,48 @@
+{
+ "cat": "sawari",
+ "slides": [
+  {
+   "kind": "title",
+   "tag": "Varaha · Varaha avatar",
+   "emoji": "🐗",
+   "h": "Varaha avatar ने <b>Boar</b> को ही क्यों चुना?",
+   "s": "कथा जानने के लिए स्वाइप करें →",
+   "swipe": true
+  },
+  {
+   "kind": "story",
+   "k": "Varaha की कथा",
+   "p": "When the demon Hiranyaksha dragged Mother Earth to the bottom of the ocean, Vishnu became Varaha the boar and lifted her up on his tusks.",
+   "swipe": true
+  },
+  {
+   "kind": "guard",
+   "emoji": "🐗",
+   "k": "मान्यता है कि...",
+   "p1": "It rescues land, property and lost status.",
+   "p2": "It digs you out of deep trouble.",
+   "mantra": "ॐ वराहाय नमः",
+   "note": "कथाओं और लोक-मान्यताओं पर आधारित",
+   "swipe": true
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "caption": "🐗 Why did Varaha avatar choose the Boar? | Varaha\n\nWhen the demon Hiranyaksha dragged Mother Earth to the bottom of the ocean, Vishnu became Varaha the boar and lifted her up on his tusks.\n\n✦ It rescues land, property and lost status.\n✦ It digs you out of deep trouble.\n\n(कथाओं और मान्यताओं पर आधारित)\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n🛕 3D सवारी मूर्ति · ब्लैक या व्हाइट · फ्री डिलीवरी\n✨ मंत्रित सवारी: बेस पर मंत्र “ॐ वराहाय नमः” + आपके नाम-गोत्र से 108 जाप\n\n💬 आपको इनमें से कौन सी कथा पता थी? 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #explorepage",
+ "hook": "Varaha avatar ने Boar को ही क्यों चुना?",
+ "files": [
+  "s1.jpg",
+  "s2.jpg",
+  "s3.jpg",
+  "s4.jpg"
+ ],
+ "slot": {
+  "id": "p050",
+  "when": "2027-01-09T16:30:00+05:30",
+  "type": "post",
+  "idx": 50,
+  "day": 9,
+  "date": "2027-01-09"
+ }
+}

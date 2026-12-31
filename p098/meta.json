@@ -1,0 +1,24 @@
+{
+ "cat": "quote",
+ "slides": [
+  {
+   "kind": "quote",
+   "emoji": "🦚",
+   "a": "मोर नाचता है बारिश में,",
+   "b": "दुख में भी अपनी चमक मत खोइए।"
+  }
+ ],
+ "caption": "मोर नाचता है बारिश में, दुख में भी अपनी चमक मत खोइए।\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n\n💬 किसे भेजेंगे ये कथा? टैग करें 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #explorepage",
+ "hook": "मोर नाचता है बारिश में,",
+ "files": [
+  "s1.jpg"
+ ],
+ "slot": {
+  "id": "p098",
+  "when": "2027-01-13T22:45:00+05:30",
+  "type": "post",
+  "idx": 98,
+  "day": 13,
+  "date": "2027-01-13"
+ }
+}
