@@ -1,0 +1,48 @@
+{
+ "cat": "sawari",
+ "slides": [
+  {
+   "kind": "title",
+   "tag": "Rishyashringa · King Dasharatha",
+   "emoji": "🦌",
+   "h": "King Dasharatha ने <b>Deer-horned sage</b> को ही क्यों चुना?",
+   "s": "कथा जानने के लिए स्वाइप करें →",
+   "swipe": true
+  },
+  {
+   "kind": "story",
+   "k": "Rishyashringa की कथा",
+   "p": "Sage Rishyashringa, born with small deer horns, brought rain wherever he went. He led King Dasharatha's Putrakameshti yagna, after which Rama and his brothers were born.",
+   "swipe": true
+  },
+  {
+   "kind": "guard",
+   "emoji": "🦌",
+   "k": "मान्यता है कि...",
+   "p1": "It blesses couples with santan.",
+   "p2": "It ends dry spells in life and luck.",
+   "mantra": "ॐ ऋष्यशृङ्गाय नमः",
+   "note": "कथाओं और लोक-मान्यताओं पर आधारित",
+   "swipe": true
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "caption": "🦌 Why did King Dasharatha choose the Deer-horned sage? | Rishyashringa\n\nSage Rishyashringa, born with small deer horns, brought rain wherever he went. He led King Dasharatha's Putrakameshti yagna, after which Rama and his brothers were born.\n\n✦ It blesses couples with santan.\n✦ It ends dry spells in life and luck.\n\n(कथाओं और मान्यताओं पर आधारित)\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n🛕 3D सवारी मूर्ति · ब्लैक या व्हाइट · फ्री डिलीवरी\n✨ मंत्रित सवारी: बेस पर मंत्र “ॐ ऋष्यशृङ्गाय नमः” + आपके नाम-गोत्र से 108 जाप\n\n💬 किसे भेजेंगे ये कथा? टैग करें 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #explorepage",
+ "hook": "King Dasharatha ने Deer-horned sage को ही क्यों चुना?",
+ "files": [
+  "s1.jpg",
+  "s2.jpg",
+  "s3.jpg",
+  "s4.jpg"
+ ],
+ "slot": {
+  "id": "p078",
+  "when": "2027-01-12T08:45:00+05:30",
+  "type": "post",
+  "idx": 78,
+  "day": 12,
+  "date": "2027-01-12"
+ }
+}

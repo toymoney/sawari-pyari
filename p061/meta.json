@@ -1,0 +1,48 @@
+{
+ "cat": "sawari",
+ "slides": [
+  {
+   "kind": "title",
+   "tag": "Hayagriva · Lord Hayagriva",
+   "emoji": "🐴",
+   "h": "Lord Hayagriva ने <b>Horse-headed Vishnu</b> को ही क्यों चुना?",
+   "s": "कथा जानने के लिए स्वाइप करें →",
+   "swipe": true
+  },
+  {
+   "kind": "story",
+   "k": "Hayagriva की कथा",
+   "p": "When two demons stole the Vedas from Brahma, Vishnu took the horse-headed form of Hayagriva, destroyed them and returned the Vedas. Students pray to him before exams.",
+   "swipe": true
+  },
+  {
+   "kind": "guard",
+   "emoji": "🐴",
+   "k": "मान्यता है कि...",
+   "p1": "It sharpens learning, memory and speech.",
+   "p2": "It protects your knowledge and hard work from being stolen.",
+   "mantra": "ॐ श्री हयग्रीवाय नमः",
+   "note": "कथाओं और लोक-मान्यताओं पर आधारित",
+   "swipe": true
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "caption": "🐴 Why did Lord Hayagriva choose the Horse-headed Vishnu? | Hayagriva\n\nWhen two demons stole the Vedas from Brahma, Vishnu took the horse-headed form of Hayagriva, destroyed them and returned the Vedas. Students pray to him before exams.\n\n✦ It sharpens learning, memory and speech.\n✦ It protects your knowledge and hard work from being stolen.\n\n(कथाओं और मान्यताओं पर आधारित)\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n🛕 3D सवारी मूर्ति · ब्लैक या व्हाइट · फ्री डिलीवरी\n✨ मंत्रित सवारी: बेस पर मंत्र “ॐ श्री हयग्रीवाय नमः” + आपके नाम-गोत्र से 108 जाप\n\n💬 इस सवारी के बारे में और क्या जानते हैं? कमेंट करें 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #reelsindia",
+ "hook": "Lord Hayagriva ने Horse-headed Vishnu को ही क्यों चुना?",
+ "files": [
+  "s1.jpg",
+  "s2.jpg",
+  "s3.jpg",
+  "s4.jpg"
+ ],
+ "slot": {
+  "id": "p061",
+  "when": "2027-01-10T16:45:00+05:30",
+  "type": "post",
+  "idx": 61,
+  "day": 10,
+  "date": "2027-01-10"
+ }
+}

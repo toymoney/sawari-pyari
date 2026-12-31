@@ -1,0 +1,48 @@
+{
+ "cat": "sawari",
+ "slides": [
+  {
+   "kind": "title",
+   "tag": "Shukadeva · Sage Shukadeva",
+   "emoji": "🦜",
+   "h": "Sage Shukadeva ने <b>Parrot-faced sage</b> को ही क्यों चुना?",
+   "s": "कथा जानने के लिए स्वाइप करें →",
+   "swipe": true
+  },
+  {
+   "kind": "story",
+   "k": "Shukadeva की कथा",
+   "p": "Sage Shukadeva, son of Vyasa, is shown with a parrot's face. He narrated the Bhagavata Purana to King Parikshit.",
+   "swipe": true
+  },
+  {
+   "kind": "guard",
+   "emoji": "🦜",
+   "k": "मान्यता है कि...",
+   "p1": "It blesses clear, sweet speech and learning.",
+   "p2": "It helps children speak and study well.",
+   "mantra": "ॐ शुकदेवाय नमः",
+   "note": "कथाओं और लोक-मान्यताओं पर आधारित",
+   "swipe": true
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "caption": "🦜 Why did Sage Shukadeva choose the Parrot-faced sage? | Shukadeva\n\nSage Shukadeva, son of Vyasa, is shown with a parrot's face. He narrated the Bhagavata Purana to King Parikshit.\n\n✦ It blesses clear, sweet speech and learning.\n✦ It helps children speak and study well.\n\n(कथाओं और मान्यताओं पर आधारित)\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n🛕 3D सवारी मूर्ति · ब्लैक या व्हाइट · फ्री डिलीवरी\n✨ मंत्रित सवारी: बेस पर मंत्र “ॐ शुकदेवाय नमः” + आपके नाम-गोत्र से 108 जाप\n\n💬 अपनी सवारी कमेंट में लिखिए 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #explorepage",
+ "hook": "Sage Shukadeva ने Parrot-faced sage को ही क्यों चुना?",
+ "files": [
+  "s1.jpg",
+  "s2.jpg",
+  "s3.jpg",
+  "s4.jpg"
+ ],
+ "slot": {
+  "id": "p092",
+  "when": "2027-01-13T13:45:00+05:30",
+  "type": "post",
+  "idx": 92,
+  "day": 13,
+  "date": "2027-01-13"
+ }
+}

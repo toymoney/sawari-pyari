@@ -1,0 +1,24 @@
+{
+ "cat": "quote",
+ "slides": [
+  {
+   "kind": "quote",
+   "emoji": "🐂",
+   "a": "नंदी कभी जल्दी नहीं करते,",
+   "b": "बस इंतज़ार करते हैं — पूरे विश्वास से।"
+  }
+ ],
+ "caption": "नंदी कभी जल्दी नहीं करते, बस इंतज़ार करते हैं — पूरे विश्वास से।\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n\n💬 1 से 10 — ये कथा कितनी पसंद आई? 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #explorepage",
+ "hook": "नंदी कभी जल्दी नहीं करते,",
+ "files": [
+  "s1.jpg"
+ ],
+ "slot": {
+  "id": "p044",
+  "when": "2027-01-09T07:00:00+05:30",
+  "type": "post",
+  "idx": 44,
+  "day": 9,
+  "date": "2027-01-09"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "cat": "sawari",
+ "slides": [
+  {
+   "kind": "title",
+   "tag": "Magar · Maa Khodiyar",
+   "emoji": "🐊",
+   "h": "Maa Khodiyar ने <b>Crocodile</b> को ही क्यों चुना?",
+   "s": "कथा जानने के लिए स्वाइप करें →",
+   "swipe": true
+  },
+  {
+   "kind": "story",
+   "k": "Magar की कथा",
+   "p": "Maa Khodiyar of Gujarat rides a crocodile. Legend says she leapt into the sea to save her brother and returned riding a magar; Gujarati families still pray to her for protection.",
+   "swipe": true
+  },
+  {
+   "kind": "guard",
+   "emoji": "🐊",
+   "k": "मान्यता है कि...",
+   "p1": "Protection near water and on journeys.",
+   "p2": "It keeps the family safe and together.",
+   "mantra": "ॐ खोडियार मातायै नमः",
+   "note": "कथाओं और लोक-मान्यताओं पर आधारित",
+   "swipe": true
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "caption": "🐊 Why did Maa Khodiyar choose the Crocodile? | Magar\n\nMaa Khodiyar of Gujarat rides a crocodile. Legend says she leapt into the sea to save her brother and returned riding a magar; Gujarati families still pray to her for protection.\n\n✦ Protection near water and on journeys.\n✦ It keeps the family safe and together.\n\n(कथाओं और मान्यताओं पर आधारित)\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n🛕 3D सवारी मूर्ति · ब्लैक या व्हाइट · फ्री डिलीवरी\n✨ मंत्रित सवारी: बेस पर मंत्र “ॐ खोडियार मातायै नमः” + आपके नाम-गोत्र से 108 जाप\n\n💬 किसे भेजेंगे ये कथा? टैग करें 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #explorepage",
+ "hook": "Maa Khodiyar ने Crocodile को ही क्यों चुना?",
+ "files": [
+  "s1.jpg",
+  "s2.jpg",
+  "s3.jpg",
+  "s4.jpg"
+ ],
+ "slot": {
+  "id": "p068",
+  "when": "2027-01-11T10:30:00+05:30",
+  "type": "post",
+  "idx": 68,
+  "day": 11,
+  "date": "2027-01-11"
+ }
+}

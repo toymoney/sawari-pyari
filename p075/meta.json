@@ -1,0 +1,48 @@
+{
+ "cat": "sawari",
+ "slides": [
+  {
+   "kind": "title",
+   "tag": "Chakor · Chandra Dev",
+   "emoji": "🐦",
+   "h": "Chandra Dev ने <b>Moon partridge</b> को ही क्यों चुना?",
+   "s": "कथा जानने के लिए स्वाइप करें →",
+   "swipe": true
+  },
+  {
+   "kind": "story",
+   "k": "Chakor की कथा",
+   "p": "In Sanskrit poetry the chakor bird lives on moonlight alone, gazing at the Moon all night — the symbol of a love that never looks away.",
+   "swipe": true
+  },
+  {
+   "kind": "guard",
+   "emoji": "🐦",
+   "k": "मान्यता है कि...",
+   "p1": "It brings faithful, devoted love.",
+   "p2": "It calms the mind on full-moon nights.",
+   "mantra": "ॐ चन्द्राय नमः",
+   "note": "कथाओं और लोक-मान्यताओं पर आधारित",
+   "swipe": true
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "caption": "🐦 Why did Chandra Dev choose the Moon partridge? | Chakor\n\nIn Sanskrit poetry the chakor bird lives on moonlight alone, gazing at the Moon all night — the symbol of a love that never looks away.\n\n✦ It brings faithful, devoted love.\n✦ It calms the mind on full-moon nights.\n\n(कथाओं और मान्यताओं पर आधारित)\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n🛕 3D सवारी मूर्ति · ब्लैक या व्हाइट · फ्री डिलीवरी\n✨ मंत्रित सवारी: बेस पर मंत्र “ॐ चन्द्राय नमः” + आपके नाम-गोत्र से 108 जाप\n\n💬 आपको इनमें से कौन सी कथा पता थी? 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #reelsindia",
+ "hook": "Chandra Dev ने Moon partridge को ही क्यों चुना?",
+ "files": [
+  "s1.jpg",
+  "s2.jpg",
+  "s3.jpg",
+  "s4.jpg"
+ ],
+ "slot": {
+  "id": "p075",
+  "when": "2027-01-11T20:45:00+05:30",
+  "type": "post",
+  "idx": 75,
+  "day": 11,
+  "date": "2027-01-11"
+ }
+}

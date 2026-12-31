@@ -1,0 +1,48 @@
+{
+ "cat": "sawari",
+ "slides": [
+  {
+   "kind": "title",
+   "tag": "Goraiya · Lord Krishna",
+   "emoji": "🐦",
+   "h": "Lord Krishna ने <b>Sparrow</b> को ही क्यों चुना?",
+   "s": "कथा जानने के लिए स्वाइप करें →",
+   "swipe": true
+  },
+  {
+   "kind": "story",
+   "k": "Goraiya की कथा",
+   "p": "A popular telling says that at Kurukshetra Krishna dropped an elephant's bell over a sparrow's nest; after eighteen days of war the eggs were found safe beneath it.",
+   "swipe": true
+  },
+  {
+   "kind": "guard",
+   "emoji": "🐦",
+   "k": "मान्यता है कि...",
+   "p1": "It protects your home and little ones in the worst times.",
+   "p2": "It brings the peace of a small, safe nest.",
+   "mantra": "ॐ क्लीं कृष्णाय नमः",
+   "note": "कथाओं और लोक-मान्यताओं पर आधारित",
+   "swipe": true
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "caption": "🐦 Why did Lord Krishna choose the Sparrow? | Goraiya\n\nA popular telling says that at Kurukshetra Krishna dropped an elephant's bell over a sparrow's nest; after eighteen days of war the eggs were found safe beneath it.\n\n✦ It protects your home and little ones in the worst times.\n✦ It brings the peace of a small, safe nest.\n\n(कथाओं और मान्यताओं पर आधारित)\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n🛕 3D सवारी मूर्ति · ब्लैक या व्हाइट · फ्री डिलीवरी\n✨ मंत्रित सवारी: बेस पर मंत्र “ॐ क्लीं कृष्णाय नमः” + आपके नाम-गोत्र से 108 जाप\n\n💬 1 से 10 — ये कथा कितनी पसंद आई? 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #reelsindia",
+ "hook": "Lord Krishna ने Sparrow को ही क्यों चुना?",
+ "files": [
+  "s1.jpg",
+  "s2.jpg",
+  "s3.jpg",
+  "s4.jpg"
+ ],
+ "slot": {
+  "id": "p099",
+  "when": "2027-01-14T07:30:00+05:30",
+  "type": "post",
+  "idx": 99,
+  "day": 14,
+  "date": "2027-01-14"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "cat": "sawari",
+ "slides": [
+  {
+   "kind": "title",
+   "tag": "Manduka · Parjanya, lord of rain",
+   "emoji": "🐸",
+   "h": "Parjanya, lord of rain ने <b>Frog</b> को ही क्यों चुना?",
+   "s": "कथा जानने के लिए स्वाइप करें →",
+   "swipe": true
+  },
+  {
+   "kind": "story",
+   "k": "Manduka की कथा",
+   "p": "The Rigveda has a hymn praising frogs, whose voices call the monsoon. In villages frog weddings are still held to bring the rain.",
+   "swipe": true
+  },
+  {
+   "kind": "guard",
+   "emoji": "🐸",
+   "k": "मान्यता है कि...",
+   "p1": "It ends dry spells in money and luck.",
+   "p2": "It brings fertility and growth.",
+   "mantra": "ॐ पर्जन्याय नमः",
+   "note": "कथाओं और लोक-मान्यताओं पर आधारित",
+   "swipe": true
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "caption": "🐸 Why did Parjanya, lord of rain choose the Frog? | Manduka\n\nThe Rigveda has a hymn praising frogs, whose voices call the monsoon. In villages frog weddings are still held to bring the rain.\n\n✦ It ends dry spells in money and luck.\n✦ It brings fertility and growth.\n\n(कथाओं और मान्यताओं पर आधारित)\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n🛕 3D सवारी मूर्ति · ब्लैक या व्हाइट · फ्री डिलीवरी\n✨ मंत्रित सवारी: बेस पर मंत्र “ॐ पर्जन्याय नमः” + आपके नाम-गोत्र से 108 जाप\n\n💬 इस सवारी के बारे में और क्या जानते हैं? कमेंट करें 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #reelsindia",
+ "hook": "Parjanya, lord of rain ने Frog को ही क्यों चुना?",
+ "files": [
+  "s1.jpg",
+  "s2.jpg",
+  "s3.jpg",
+  "s4.jpg"
+ ],
+ "slot": {
+  "id": "p051",
+  "when": "2027-01-09T17:30:00+05:30",
+  "type": "post",
+  "idx": 51,
+  "day": 9,
+  "date": "2027-01-09"
+ }
+}
