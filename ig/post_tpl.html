@@ -1,0 +1,36 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Yatra;src:url(assets/fonts/yatra-one-devanagari-400-normal.woff2)}
+@font-face{font-family:Yatra;src:url(assets/fonts/yatra-one-latin-400-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:Mukta;font-weight:800;src:url(assets/fonts/mukta-devanagari-800-normal.woff2)}
+@font-face{font-family:Mukta;font-weight:800;src:url(assets/fonts/mukta-latin-800-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F,U+20B9}
+@font-face{font-family:Mukta;font-weight:600;src:url(assets/fonts/mukta-devanagari-600-normal.woff2)}
+@font-face{font-family:Mukta;font-weight:600;src:url(assets/fonts/mukta-latin-600-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F,U+20B9}
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1350px;overflow:hidden;font-family:Mukta,"Noto Color Emoji",sans-serif;color:#fff}
+body{background:radial-gradient(circle at 50% 38%,#a3242f,#3b0a10 62%,#1a0306)}
+.fr{position:absolute;inset:34px;border:4px solid rgba(255,211,107,.75);border-radius:36px}
+.fr2{position:absolute;inset:50px;border:2px dashed rgba(255,211,107,.35);border-radius:28px}
+.c{position:absolute;left:110px;right:110px;top:130px;bottom:150px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:34px}
+.emo{font-size:300px;line-height:1;filter:drop-shadow(0 18px 30px rgba(0,0,0,.5))}
+.h{font-weight:800;font-size:84px;line-height:1.15;text-shadow:0 5px 0 rgba(0,0,0,.4)}
+.h b{color:#ffd36b}
+.s{font-weight:600;font-size:46px;line-height:1.35;color:#ffeccc}
+.k{font-family:Yatra;font-size:64px;color:#ffd36b}
+.p{font-weight:600;font-size:50px;line-height:1.42;text-align:left}
+.tag{font-weight:800;font-size:40px;letter-spacing:3px;color:#2a0609;background:#ffd36b;padding:10px 28px;border-radius:999px}
+.ft{position:absolute;bottom:80px;left:0;right:0;text-align:center;font-family:Yatra;font-size:46px;color:#ffd36b}
+.sw{position:absolute;bottom:84px;right:100px;font-weight:800;font-size:38px;color:#ffeccc}
+.url{font-weight:800;font-size:80px;color:#2a0609;background:linear-gradient(90deg,#ffe29a,#ffb02e);padding:22px 54px;border-radius:999px}
+.q1{font-family:Yatra;font-size:96px;line-height:1.2;color:#fff}
+.q2{font-family:Yatra;font-size:96px;line-height:1.2;color:#ffd36b}
+</style></head><body><div class="fr"></div><div class="fr2"></div><div class="c" id="c"></div><div class="ft">सवारी प्यारी</div><div class="sw" id="sw"></div>
+<script>
+function esc(s){return s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]))}
+function slide(d){const c=document.getElementById('c');document.getElementById('sw').textContent=d.swipe?'स्वाइप करें →':'';
+ if(d.kind==='title')c.innerHTML=`<div class="tag">${esc(d.tag)}</div><div class="emo">${d.emoji}</div><div class="h">${d.h}</div><div class="s">${esc(d.s)}</div>`;
+ else if(d.kind==='story')c.innerHTML=`<div class="k">${esc(d.k)}</div><div class="p">${esc(d.p)}</div>`;
+ else if(d.kind==='guard')c.innerHTML=`<div class="emo" style="font-size:180px">${d.emoji}</div><div class="k">${esc(d.k)}</div><div class="p">✦ ${esc(d.p1)}<br><br>✦ ${esc(d.p2)}</div><div class="s" style="font-size:34px;opacity:.75">${esc(d.note)}</div>`;
+ else if(d.kind==='cta')c.innerHTML=`<div class="h">आपकी सवारी<br><b>कौन सी है?</b></div><div class="s">जन्म-तारीख़, समय और जगह डालिए —<br>फ्री में जानिए</div><div class="url">sawaripyari.in</div><div class="s">🔗 लिंक बायो में · 3D सवारी मूर्ति · फ्री डिलीवरी</div>`;
+ else if(d.kind==='quote')c.innerHTML=`<div class="emo" style="font-size:200px">${d.emoji}</div><div class="q1">${esc(d.a)}</div><div class="q2">${esc(d.b)}</div>`;
+ document.title='ready'}
+</script></body></html>

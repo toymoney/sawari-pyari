@@ -1,0 +1,47 @@
+name: ig-produce
+on:
+  schedule:
+    - cron: "17 14 * * *"   # 19:47 IST daily: renders today + next 2 days if missing
+  workflow_dispatch:
+    inputs:
+      only: { description: "comma-separated slot ids", required: false, default: "" }
+  push:
+    branches: [reels]
+    paths: ["ig/produce_request.txt"]
+concurrency: { group: ig-produce, cancel-in-progress: false }
+permissions: { contents: write }
+jobs:
+  produce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: reels, fetch-depth: 1 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - name: Install voice + render tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-color-emoji ffmpeg >/dev/null
+          pip install -q git+https://github.com/huggingface/parler-tts.git soundfile sentencepiece playwright
+          pip install -q -U "protobuf>=5.28"
+          pip install -q --force-reinstall --no-deps --index-url https://download.pytorch.org/whl/cpu torch==2.5.1 torchaudio==2.5.1
+          python -m playwright install chromium
+      - name: Media worktree
+        run: |
+          git config user.name "sawari-bot"; git config user.email "sawari-bot@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin media; then
+            git fetch -q --depth=1 origin media && git worktree add media_wt origin/media && (cd media_wt && git checkout -q -B media)
+          else
+            git worktree add --detach media_wt && (cd media_wt && git checkout -q --orphan media && git rm -rfq . && echo "# Sawari Pyari media" > README.md)
+          fi
+      - name: Render
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: |
+          ONLY="${{ github.event.inputs.only }}"
+          [ -z "$ONLY" ] && [ -f ig/produce_request.txt ] && [ "${{ github.event_name }}" = "push" ] && ONLY="$(tr -d ' \n' < ig/produce_request.txt)"
+          python ig/produce.py media_wt --days 2 ${ONLY:+--only $ONLY}
+      - name: Save media
+        run: |
+          cd media_wt && git add -A && (git commit -qm "media $(date -u +%F_%H%M)" && git push -q origin HEAD:media) || echo "nothing new"
