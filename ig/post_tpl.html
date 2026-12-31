@@ -30,7 +30,7 @@ function slide(d){const c=document.getElementById('c');document.getElementById('
  if(d.kind==='title')c.innerHTML=`<div class="tag">${esc(d.tag)}</div><div class="emo">${d.emoji}</div><div class="h">${d.h}</div><div class="s">${esc(d.s)}</div>`;
  else if(d.kind==='story')c.innerHTML=`<div class="k">${esc(d.k)}</div><div class="p">${esc(d.p)}</div>`;
  else if(d.kind==='guard')c.innerHTML=`<div class="emo" style="font-size:180px">${d.emoji}</div><div class="k">${esc(d.k)}</div><div class="p">✦ ${esc(d.p1)}<br><br>✦ ${esc(d.p2)}</div><div class="s" style="font-size:34px;opacity:.75">${esc(d.note)}</div>`;
- else if(d.kind==='cta')c.innerHTML=`<div class="h">आपकी सवारी<br><b>कौन सी है?</b></div><div class="s">जन्म-तारीख़, समय और जगह डालिए —<br>फ्री में जानिए</div><div class="url">sawaripyari.in</div><div class="s">🔗 लिंक बायो में · 3D सवारी मूर्ति · फ्री डिलीवरी</div>`;
+ else if(d.kind==='cta')c.innerHTML=`<div class="h">आपकी सवारी<br><b>कौन सी है?</b></div><div class="s">जन्म-तारीख़, समय और जगह डालिए —<br>फ्री में जानिए</div><div class="url">sawaripyari.in</div><div class="s" style="background:rgba(255,211,107,.14);border:2px solid rgba(255,211,107,.6);border-radius:22px;padding:14px 22px">✨ <b style="color:#ffd36b">मंत्रित सवारी</b> — बेस पर मंत्र +<br>आपके नाम-गोत्र से 108 जाप</div><div class="s">🔗 लिंक बायो में · फ्री डिलीवरी</div>`;
  else if(d.kind==='quote')c.innerHTML=`<div class="emo" style="font-size:200px">${d.emoji}</div><div class="q1">${esc(d.a)}</div><div class="q2">${esc(d.b)}</div>`;
  document.title='ready'}
 </script></body></html>

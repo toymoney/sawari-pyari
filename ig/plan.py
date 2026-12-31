@@ -56,7 +56,7 @@ def reel_item(i):
     q = C.QUESTIONS[cat][i % 3]
     cap = (f"{h1} {h2}\n\n{C.EMOJI[key]} {deity} की सवारी — {name}\n{myth}\n{belief}\n\n"
            f"🔮 आपकी सवारी कौन सी है? जन्म-तारीख़ से फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n"
-           f"🛕 अपनी सवारी की 3D मूर्ति मँगवाइए · पूरे भारत में फ्री डिलीवरी\n\n💬 {q}\n\n"
+           f"🛕 अपनी सवारी की 3D मूर्ति मँगवाइए · फ्री डिलीवरी\n✨ मंत्रित सवारी: बेस पर देवता का मंत्र + आपके नाम-गोत्र से 108 जाप\n\n💬 {q}\n\n"
            f"(कथाओं और मान्यताओं पर आधारित कहानी)\n.\n{tags_for(cat, deity, i)}")
     return {"cat": cat, "sawari": key, "emoji": C.EMOJI[key], "cover": cover, "lines": C.reel_lines(i),
             "kinds": ["hook", "hook", "twist", "reveal", "myth", "belief", "cta"], "caption": cap, "hook": h1}
@@ -98,7 +98,7 @@ def post_item(i):
     ]
     cap = (f"{emo} Why did {deity} choose the {en}? | {d['name']}\n\n{d['story']}\n\n✦ {d['p1']}\n✦ {d['p2']}\n\n"
            f"(कथाओं और मान्यताओं पर आधारित)\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n"
-           f"🛕 3D सवारी मूर्ति · ब्लैक या व्हाइट · फ्री डिलीवरी\n\n💬 {QS[i % len(QS)]}\n.\n{tags_for('base', None, i)}")
+           f"🛕 3D सवारी मूर्ति · ब्लैक या व्हाइट · फ्री डिलीवरी\n✨ मंत्रित सवारी: बेस पर मंत्र “{d['mantra']}” + आपके नाम-गोत्र से 108 जाप\n\n💬 {QS[i % len(QS)]}\n.\n{tags_for('base', None, i)}")
     return {"cat": "sawari", "slides": slides, "caption": cap, "hook": title.replace('<b>', '').replace('</b>', '')}
 
 
