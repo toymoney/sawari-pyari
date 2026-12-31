@@ -1,10 +1,8 @@
 name: ig-produce
 on:
   schedule:
-    - cron: "17 14 * * *"   # 19:47 IST daily: renders today + next 2 days if missing
+    - cron: "17 14 * * *"   # 19:47 IST daily: renders anything missing for today + next 2 days
   workflow_dispatch:
-    inputs:
-      only: { description: "comma-separated slot ids", required: false, default: "" }
   push:
     branches: [reels]
     paths: ["ig/produce_request.txt"]
@@ -14,6 +12,9 @@ jobs:
   produce:
     runs-on: ubuntu-latest
     timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix: { shard: [0, 1, 2, 3, 4] }
     steps:
       - uses: actions/checkout@v4
         with: { ref: reels, fetch-depth: 1 }
@@ -28,20 +29,21 @@ jobs:
           python -m playwright install chromium
       - name: Media worktree
         run: |
-          git config user.name "sawari-bot"; git config user.email "sawari-bot@users.noreply.github.com"
-          if git ls-remote --exit-code --heads origin media; then
-            git fetch -q --depth=1 origin media && git worktree add media_wt origin/media && (cd media_wt && git checkout -q -B media)
-          else
-            git worktree add --detach media_wt && (cd media_wt && git checkout -q --orphan media && git rm -rfq . && echo "# Sawari Pyari media" > README.md)
-          fi
+          git config --global user.name "sawari-bot"; git config --global user.email "sawari-bot@users.noreply.github.com"
+          git fetch -q --depth=1 origin media && git worktree add media_wt origin/media && (cd media_wt && git checkout -q -B media)
       - name: Render
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
         run: |
-          ONLY="${{ github.event.inputs.only }}"
-          [ -z "$ONLY" ] && [ -f ig/produce_request.txt ] && [ "${{ github.event_name }}" = "push" ] && ONLY="$(tr -d ' \n!' < ig/produce_request.txt)"; grep -q '!' ig/produce_request.txt && FORCE=--force
-          python ig/produce.py media_wt --days 2 ${ONLY:+--only $ONLY} $FORCE
+          ARGS="--days 2"
+          if [ "${{ github.event_name }}" = "push" ]; then
+            REQ="$(tr -d ' \n' < ig/produce_request.txt)"
+            if [ "$REQ" = "all" ]; then ARGS="--all"; else ARGS="--only $(echo $REQ | tr -d '!')"; echo "$REQ" | grep -q '!' && ARGS="$ARGS --force"; fi
+          fi
+          python ig/produce.py media_wt $ARGS --shard ${{ matrix.shard }}/5
       - name: Save media
         run: |
-          cd media_wt && git add -A && (git commit -qm "media $(date -u +%F_%H%M)" && git push -q origin HEAD:media) || echo "nothing new"
+          cd media_wt && git add -A
+          git commit -qm "media shard ${{ matrix.shard }} $(date -u +%F_%H%M)" || { echo "nothing new"; exit 0; }
+          for i in 1 2 3 4 5 6; do git pull -q --rebase origin media && git push -q origin HEAD:media && exit 0; sleep $((RANDOM % 20 + 5)); done; exit 1

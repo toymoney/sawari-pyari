@@ -63,9 +63,12 @@ def reel_item(i):
 
 
 def post_order():
-    """112 posts: every 9th is a quote, rest are Sawari stories in data order."""
+    """Feed order: Sawari stories, a quote every 9th slot, a mantrit explainer at slots 12, 40, 70 (and repeats later)."""
     order, qi, si = [], 0, 0
+    MT = {11: 0, 39: 1, 69: 2, 95: 0, 105: 1}
     while si < len(DATA) or qi < len(C.QUOTES):
+        if len(order) in MT and len(order) >= 9:
+            order.append(("mantrit", MT[len(order)])); continue
         if (len(order) + 1) % 9 == 0 and qi < len(C.QUOTES):
             order.append(("quote", qi)); qi += 1
         elif si < len(DATA):
@@ -82,6 +85,12 @@ QS = ["आपको इनमें से कौन सी कथा पता 
 def post_item(i):
     order = post_order()
     kind, j = order[i % len(order)]
+    if kind == "mantrit":
+        m = dict(C.MANTRIT_POSTS[j])
+        cap = (f"✨ {m['title']}\n\nहर मंत्रित सवारी आपके जन्म-विवरण से चुनी जाती है, उसके बेस पर उसी देवता का मंत्र अंकित होता है, "
+               f"और भेजने से पहले आपके नाम और गोत्र से 108 बार जाप किया जाता है।\n\n"
+               f"🔮 अपनी सवारी फ्री में जानिए, फिर ऑर्डर में ✨ मंत्रित चुनिए — sawaripyari.in (लिंक बायो में)\n\n💬 {QS[i % len(QS)]}\n.\n{tags_for('base', None, i)} #mantra #mantrit")
+        return {"cat": "mantrit", "slides": [m], "caption": cap, "hook": m["title"]}
     if kind == "quote":
         a, b = C.QUOTES[j]
         emo = ["🪔", "🐂", "🐭", "🦉", "🐂", "🦢", "🐿️", "🐢", "🦁", "🔮", "🦚", "🦅"][j % 12]
@@ -93,7 +102,7 @@ def post_item(i):
     slides = [
         {"kind": "title", "tag": f"{d['name']} · {deity}", "emoji": emo, "h": title, "s": "कथा जानने के लिए स्वाइप करें →", "swipe": True},
         {"kind": "story", "k": f"{d['name']} की कथा", "p": d["story"], "swipe": True},
-        {"kind": "guard", "emoji": emo, "k": "मान्यता है कि...", "p1": d["p1"], "p2": d["p2"], "note": "कथाओं और लोक-मान्यताओं पर आधारित", "swipe": True},
+        {"kind": "guard", "emoji": emo, "k": "मान्यता है कि...", "p1": d["p1"], "p2": d["p2"], "mantra": d["mantra"], "note": "कथाओं और लोक-मान्यताओं पर आधारित", "swipe": True},
         {"kind": "cta"},
     ]
     cap = (f"{emo} Why did {deity} choose the {en}? | {d['name']}\n\n{d['story']}\n\n✦ {d['p1']}\n✦ {d['p2']}\n\n"

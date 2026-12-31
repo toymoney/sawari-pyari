@@ -7,13 +7,14 @@ HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import plan, render, notify
 
 ap = argparse.ArgumentParser()
-ap.add_argument("media"); ap.add_argument("--days", type=int, default=2); ap.add_argument("--only", default=""); ap.add_argument("--force", action="store_true")
+ap.add_argument("media"); ap.add_argument("--days", type=int, default=2); ap.add_argument("--only", default=""); ap.add_argument("--force", action="store_true"); ap.add_argument("--all", action="store_true"); ap.add_argument("--shard", default="0/1")
 a = ap.parse_args()
 
 today = dt.datetime.now(plan.IST).date()
 want = [s for s in plan.slots() if (a.only and s["id"] in a.only.split(",")) or
-        (not a.only and today <= dt.date.fromisoformat(s["date"]) <= today + dt.timedelta(days=a.days))]
+        (not a.only and (a.all or today <= dt.date.fromisoformat(s["date"]) <= today + dt.timedelta(days=a.days)))]
 todo = [s for s in want if a.force or not os.path.exists(os.path.join(a.media, s["id"], "meta.json"))]
+k, n = map(int, a.shard.split("/")); todo = todo[k::n]
 print(f"{len(want)} slots in window, {len(todo)} to render", flush=True)
 
 DESC = ("Divya speaks in an expressive, slightly dramatic and engaging storytelling tone at a slightly fast pace. "
@@ -72,6 +73,6 @@ for s in todo:
 
 if done or failed:
     days = sorted({s["date"] for s in want})
-    msg = f"🎬 Sawari Pyari content ready\nRendered: {len(done)} ({sum(1 for d in done if d[0]=='r')} reels, {sum(1 for d in done if d[0]=='p')} posts)\nFor: {', '.join(days)}"
+    msg = f"🎬 Sawari Pyari content ready (part {k+1}/{n})\nRendered: {len(done)} ({sum(1 for d in done if d[0]=='r')} reels, {sum(1 for d in done if d[0]=='p')} posts)\nFor: {', '.join(days)}"
     if failed: msg += f"\n⚠️ Failed: {', '.join(failed)}"
     notify.tg(msg)

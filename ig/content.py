@@ -119,7 +119,8 @@ TAGS = {
 def reel_lines(i):
     cat, key, h1, h2, cover = REELS[i]
     name, deity, myth, belief = SW[key]
-    return [h1, h2, TWISTS[i % len(TWISTS)], REVEAL.format(deity=deity, name=name), myth, belief, CTAS[i % len(CTAS)]]
+    cta = CTAS[3] if i % 2 == 0 else CTAS[(i // 2) % 3]  # every 2nd reel ends on the mantrit offer
+    return [h1, h2, TWISTS[i % len(TWISTS)], REVEAL.format(deity=deity, name=name), myth, belief, cta]
 
 QUOTES = [
  ("देवता की सवारी,", "अब हुई तुम्हारी।"),
@@ -134,4 +135,15 @@ QUOTES = [
  ("आपकी सवारी कौन सी है?", "जन्म-तारीख़ से जानिए — sawaripyari.in"),
  ("मोर नाचता है बारिश में,", "दुख में भी अपनी चमक मत खोइए।"),
  ("गरुड़ ने माँ के लिए स्वर्ग जीत लिया,", "प्रेम से बड़ी कोई शक्ति नहीं।"),
+]
+
+# Mantrit explainer posts (single image), mixed into the feed
+MANTRIT_POSTS = [
+ {"kind": "mt_vs", "title": "साधारण मूर्ति या मंत्रित सवारी?",
+  "left": ["बाज़ार की कोई भी मूर्ति", "किसी के लिए भी बनी", "कोई मंत्र नहीं", "कोई संकल्प नहीं"],
+  "right": ["जन्म-विवरण से चुनी आपकी सवारी", "बेस पर उसी देवता का मंत्र", "आपके नाम-गोत्र से 108 जाप", "फिर आपके घर तक — फ्री डिलीवरी"]},
+ {"kind": "mt_steps", "title": "मंत्रित सवारी कैसे बनती है?",
+  "steps": ["जन्म-तारीख़, समय, जगह से आपकी सवारी", "आपके आकार और रंग में 3D प्रिंट", "बेस पर देवता का मंत्र अंकित", "आपके नाम-गोत्र से 108 जाप, फिर पैकिंग"]},
+ {"kind": "mt_list", "title": "हर सवारी का अपना मंत्र",
+  "rows": [["🦉", "उलूक", "ॐ श्रीं महालक्ष्म्यै नमः"], ["🐭", "मूषक", "ॐ गं गणपतये नमः"], ["🐂", "नंदी", "ॐ नमः शिवाय"], ["🦁", "सिंह", "ॐ दुं दुर्गायै नमः"], ["🦢", "हंस", "ॐ ऐं सरस्वत्यै नमः"]]},
 ]
