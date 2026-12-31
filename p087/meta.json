@@ -1,0 +1,48 @@
+{
+ "cat": "sawari",
+ "slides": [
+  {
+   "kind": "title",
+   "tag": "Nila Ghoda · Goga ji",
+   "emoji": "🐎",
+   "h": "Goga ji ने <b>Blue horse</b> को ही क्यों चुना?",
+   "s": "कथा जानने के लिए स्वाइप करें →",
+   "swipe": true
+  },
+  {
+   "kind": "story",
+   "k": "Nila Ghoda की कथा",
+   "p": "Goga ji, folk deity of Rajasthan and Punjab, rides a blue horse and is prayed to for protection from snakes. His fair at Gogamedi draws lakhs of devotees.",
+   "swipe": true
+  },
+  {
+   "kind": "guard",
+   "emoji": "🐎",
+   "k": "मान्यता है कि...",
+   "p1": "Protection from snakes and hidden dangers.",
+   "p2": "It calms Rahu and Kaal Sarp troubles.",
+   "mantra": "ॐ गोगा जी नमः",
+   "note": "कथाओं और लोक-मान्यताओं पर आधारित",
+   "swipe": true
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "caption": "🐎 Why did Goga ji choose the Blue horse? | Nila Ghoda\n\nGoga ji, folk deity of Rajasthan and Punjab, rides a blue horse and is prayed to for protection from snakes. His fair at Gogamedi draws lakhs of devotees.\n\n✦ Protection from snakes and hidden dangers.\n✦ It calms Rahu and Kaal Sarp troubles.\n\n(कथाओं और मान्यताओं पर आधारित)\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n🛕 3D सवारी मूर्ति · ब्लैक या व्हाइट · फ्री डिलीवरी\n✨ मंत्रित सवारी: बेस पर मंत्र “ॐ गोगा जी नमः” + आपके नाम-गोत्र से 108 जाप\n\n💬 अपनी सवारी कमेंट में लिखिए 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #reelsindia",
+ "hook": "Goga ji ने Blue horse को ही क्यों चुना?",
+ "files": [
+  "s1.jpg",
+  "s2.jpg",
+  "s3.jpg",
+  "s4.jpg"
+ ],
+ "slot": {
+  "id": "p087",
+  "when": "2027-01-12T22:30:00+05:30",
+  "type": "post",
+  "idx": 87,
+  "day": 12,
+  "date": "2027-01-12"
+ }
+}

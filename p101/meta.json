@@ -1,0 +1,48 @@
+{
+ "cat": "sawari",
+ "slides": [
+  {
+   "kind": "title",
+   "tag": "Yali · South Indian temples",
+   "emoji": "🦁",
+   "h": "South Indian temples ने <b>Temple guardian</b> को ही क्यों चुना?",
+   "s": "कथा जानने के लिए स्वाइप करें →",
+   "swipe": true
+  },
+  {
+   "kind": "story",
+   "k": "Yali की कथा",
+   "p": "Yalis — part lion, part elephant, part horse — are carved on the pillars of South Indian temples, guarding the gods inside.",
+   "swipe": true
+  },
+  {
+   "kind": "guard",
+   "emoji": "🦁",
+   "k": "मान्यता है कि...",
+   "p1": "It guards your entrance like a temple gate.",
+   "p2": "It protects property and shop from bad energy.",
+   "mantra": "ॐ नमः शिवाय",
+   "note": "कथाओं और लोक-मान्यताओं पर आधारित",
+   "swipe": true
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "caption": "🦁 Why did South Indian temples choose the Temple guardian? | Yali\n\nYalis — part lion, part elephant, part horse — are carved on the pillars of South Indian temples, guarding the gods inside.\n\n✦ It guards your entrance like a temple gate.\n✦ It protects property and shop from bad energy.\n\n(कथाओं और मान्यताओं पर आधारित)\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n🛕 3D सवारी मूर्ति · ब्लैक या व्हाइट · फ्री डिलीवरी\n✨ मंत्रित सवारी: बेस पर मंत्र “ॐ नमः शिवाय” + आपके नाम-गोत्र से 108 जाप\n\n💬 इस सवारी के बारे में और क्या जानते हैं? कमेंट करें 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #reelsindia",
+ "hook": "South Indian temples ने Temple guardian को ही क्यों चुना?",
+ "files": [
+  "s1.jpg",
+  "s2.jpg",
+  "s3.jpg",
+  "s4.jpg"
+ ],
+ "slot": {
+  "id": "p101",
+  "when": "2027-01-14T10:30:00+05:30",
+  "type": "post",
+  "idx": 101,
+  "day": 14,
+  "date": "2027-01-14"
+ }
+}

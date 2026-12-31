@@ -1,0 +1,48 @@
+{
+ "cat": "sawari",
+ "slides": [
+  {
+   "kind": "title",
+   "tag": "Nahusha · King Nahusha",
+   "emoji": "🐍",
+   "h": "King Nahusha ने <b>Python</b> को ही क्यों चुना?",
+   "s": "कथा जानने के लिए स्वाइप करें →",
+   "swipe": true
+  },
+  {
+   "kind": "story",
+   "k": "Nahusha की कथा",
+   "p": "King Nahusha became Indra but, blinded by pride, was cursed to become a python. He was freed when Yudhishthira answered his questions on dharma.",
+   "swipe": true
+  },
+  {
+   "kind": "guard",
+   "emoji": "🐍",
+   "k": "मान्यता है कि...",
+   "p1": "It frees you from the results of past mistakes.",
+   "p2": "It restores lost name and position.",
+   "mantra": "ॐ नमः शिवाय",
+   "note": "कथाओं और लोक-मान्यताओं पर आधारित",
+   "swipe": true
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "caption": "🐍 Why did King Nahusha choose the Python? | Nahusha\n\nKing Nahusha became Indra but, blinded by pride, was cursed to become a python. He was freed when Yudhishthira answered his questions on dharma.\n\n✦ It frees you from the results of past mistakes.\n✦ It restores lost name and position.\n\n(कथाओं और मान्यताओं पर आधारित)\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n🛕 3D सवारी मूर्ति · ब्लैक या व्हाइट · फ्री डिलीवरी\n✨ मंत्रित सवारी: बेस पर मंत्र “ॐ नमः शिवाय” + आपके नाम-गोत्र से 108 जाप\n\n💬 1 से 10 — ये कथा कितनी पसंद आई? 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #explorepage",
+ "hook": "King Nahusha ने Python को ही क्यों चुना?",
+ "files": [
+  "s1.jpg",
+  "s2.jpg",
+  "s3.jpg",
+  "s4.jpg"
+ ],
+ "slot": {
+  "id": "p084",
+  "when": "2027-01-12T17:30:00+05:30",
+  "type": "post",
+  "idx": 84,
+  "day": 12,
+  "date": "2027-01-12"
+ }
+}

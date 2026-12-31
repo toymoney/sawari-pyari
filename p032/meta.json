@@ -1,0 +1,48 @@
+{
+ "cat": "sawari",
+ "slides": [
+  {
+   "kind": "title",
+   "tag": "Shvana · Kaal Bhairav",
+   "emoji": "🐕",
+   "h": "Kaal Bhairav ने <b>Dog</b> को ही क्यों चुना?",
+   "s": "कथा जानने के लिए स्वाइप करें →",
+   "swipe": true
+  },
+  {
+   "kind": "story",
+   "k": "Shvana की कथा",
+   "p": "Kaal Bhairav, the fierce form of Shiva and guardian of Kashi, is always followed by his dog. Feeding dogs is the simplest way to please Bhairav.",
+   "swipe": true
+  },
+  {
+   "kind": "guard",
+   "emoji": "🐕",
+   "k": "मान्यता है कि...",
+   "p1": "It guards against evil eye and black magic.",
+   "p2": "It warns of theft, fraud and betrayal.",
+   "mantra": "ॐ भैरवाय नमः",
+   "note": "कथाओं और लोक-मान्यताओं पर आधारित",
+   "swipe": true
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "caption": "🐕 Why did Kaal Bhairav choose the Dog? | Shvana\n\nKaal Bhairav, the fierce form of Shiva and guardian of Kashi, is always followed by his dog. Feeding dogs is the simplest way to please Bhairav.\n\n✦ It guards against evil eye and black magic.\n✦ It warns of theft, fraud and betrayal.\n\n(कथाओं और मान्यताओं पर आधारित)\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n🛕 3D सवारी मूर्ति · ब्लैक या व्हाइट · फ्री डिलीवरी\n✨ मंत्रित सवारी: बेस पर मंत्र “ॐ भैरवाय नमः” + आपके नाम-गोत्र से 108 जाप\n\n💬 अपनी सवारी कमेंट में लिखिए 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #explorepage",
+ "hook": "Kaal Bhairav ने Dog को ही क्यों चुना?",
+ "files": [
+  "s1.jpg",
+  "s2.jpg",
+  "s3.jpg",
+  "s4.jpg"
+ ],
+ "slot": {
+  "id": "p032",
+  "when": "2027-01-07T22:15:00+05:30",
+  "type": "post",
+  "idx": 32,
+  "day": 7,
+  "date": "2027-01-07"
+ }
+}

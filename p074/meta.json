@@ -1,0 +1,48 @@
+{
+ "cat": "sawari",
+ "slides": [
+  {
+   "kind": "title",
+   "tag": "Krauncha · Sage Valmiki",
+   "emoji": "🐦",
+   "h": "Sage Valmiki ने <b>Sarus crane pair</b> को ही क्यों चुना?",
+   "s": "कथा जानने के लिए स्वाइप करें →",
+   "swipe": true
+  },
+  {
+   "kind": "story",
+   "k": "Krauncha की कथा",
+   "p": "When a hunter shot one of a pair of krauncha birds, Valmiki's grief poured out as the first shloka ever spoken. From that pain came the Ramayana.",
+   "swipe": true
+  },
+  {
+   "kind": "guard",
+   "emoji": "🐦",
+   "k": "मान्यता है कि...",
+   "p1": "It turns pain into creative power.",
+   "p2": "It protects a loving pair from separation.",
+   "mantra": "ॐ वाल्मीकये नमः",
+   "note": "कथाओं और लोक-मान्यताओं पर आधारित",
+   "swipe": true
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "caption": "🐦 Why did Sage Valmiki choose the Sarus crane pair? | Krauncha\n\nWhen a hunter shot one of a pair of krauncha birds, Valmiki's grief poured out as the first shloka ever spoken. From that pain came the Ramayana.\n\n✦ It turns pain into creative power.\n✦ It protects a loving pair from separation.\n\n(कथाओं और मान्यताओं पर आधारित)\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n🛕 3D सवारी मूर्ति · ब्लैक या व्हाइट · फ्री डिलीवरी\n✨ मंत्रित सवारी: बेस पर मंत्र “ॐ वाल्मीकये नमः” + आपके नाम-गोत्र से 108 जाप\n\n💬 1 से 10 — ये कथा कितनी पसंद आई? 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #explorepage",
+ "hook": "Sage Valmiki ने Sarus crane pair को ही क्यों चुना?",
+ "files": [
+  "s1.jpg",
+  "s2.jpg",
+  "s3.jpg",
+  "s4.jpg"
+ ],
+ "slot": {
+  "id": "p074",
+  "when": "2027-01-11T19:00:00+05:30",
+  "type": "post",
+  "idx": 74,
+  "day": 11,
+  "date": "2027-01-11"
+ }
+}

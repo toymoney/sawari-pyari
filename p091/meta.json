@@ -1,0 +1,48 @@
+{
+ "cat": "sawari",
+ "slides": [
+  {
+   "kind": "title",
+   "tag": "Swarna Hamsa · Nala and Damayanti",
+   "emoji": "🦢",
+   "h": "Nala and Damayanti ने <b>Golden swan</b> को ही क्यों चुना?",
+   "s": "कथा जानने के लिए स्वाइप करें →",
+   "swipe": true
+  },
+  {
+   "kind": "story",
+   "k": "Swarna Hamsa की कथा",
+   "p": "A golden swan carried messages of love between King Nala and Princess Damayanti until they chose each other.",
+   "swipe": true
+  },
+  {
+   "kind": "guard",
+   "emoji": "🦢",
+   "k": "मान्यता है कि...",
+   "p1": "It carries your message of love to the right person.",
+   "p2": "It protects a marriage built on true love.",
+   "mantra": "ॐ नलाय नमः",
+   "note": "कथाओं और लोक-मान्यताओं पर आधारित",
+   "swipe": true
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "caption": "🦢 Why did Nala and Damayanti choose the Golden swan? | Swarna Hamsa\n\nA golden swan carried messages of love between King Nala and Princess Damayanti until they chose each other.\n\n✦ It carries your message of love to the right person.\n✦ It protects a marriage built on true love.\n\n(कथाओं और मान्यताओं पर आधारित)\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n🛕 3D सवारी मूर्ति · ब्लैक या व्हाइट · फ्री डिलीवरी\n✨ मंत्रित सवारी: बेस पर मंत्र “ॐ नलाय नमः” + आपके नाम-गोत्र से 108 जाप\n\n💬 इस सवारी के बारे में और क्या जानते हैं? कमेंट करें 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #reelsindia",
+ "hook": "Nala and Damayanti ने Golden swan को ही क्यों चुना?",
+ "files": [
+  "s1.jpg",
+  "s2.jpg",
+  "s3.jpg",
+  "s4.jpg"
+ ],
+ "slot": {
+  "id": "p091",
+  "when": "2027-01-13T11:15:00+05:30",
+  "type": "post",
+  "idx": 91,
+  "day": 13,
+  "date": "2027-01-13"
+ }
+}

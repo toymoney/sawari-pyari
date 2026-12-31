@@ -1,0 +1,48 @@
+{
+ "cat": "sawari",
+ "slides": [
+  {
+   "kind": "title",
+   "tag": "Kukkuta · Bahuchara Mata · Murugan",
+   "emoji": "🐓",
+   "h": "Bahuchara Mata · Murugan ने <b>Rooster</b> को ही क्यों चुना?",
+   "s": "कथा जानने के लिए स्वाइप करें →",
+   "swipe": true
+  },
+  {
+   "kind": "story",
+   "k": "Kukkuta की कथा",
+   "p": "The rooster flies on the flag of Lord Murugan, born from the split mango tree, and is the mount of Bahuchara Mata of Gujarat.",
+   "swipe": true
+  },
+  {
+   "kind": "guard",
+   "emoji": "🐓",
+   "k": "मान्यता है कि...",
+   "p1": "It wakes up luck and new opportunities.",
+   "p2": "It gives a bold, fearless voice.",
+   "mantra": "ॐ बहुचरायै नमः",
+   "note": "कथाओं और लोक-मान्यताओं पर आधारित",
+   "swipe": true
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "caption": "🐓 Why did Bahuchara Mata · Murugan choose the Rooster? | Kukkuta\n\nThe rooster flies on the flag of Lord Murugan, born from the split mango tree, and is the mount of Bahuchara Mata of Gujarat.\n\n✦ It wakes up luck and new opportunities.\n✦ It gives a bold, fearless voice.\n\n(कथाओं और मान्यताओं पर आधारित)\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n🛕 3D सवारी मूर्ति · ब्लैक या व्हाइट · फ्री डिलीवरी\n✨ मंत्रित सवारी: बेस पर मंत्र “ॐ बहुचरायै नमः” + आपके नाम-गोत्र से 108 जाप\n\n💬 इस सवारी के बारे में और क्या जानते हैं? कमेंट करें 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #explorepage",
+ "hook": "Bahuchara Mata · Murugan ने Rooster को ही क्यों चुना?",
+ "files": [
+  "s1.jpg",
+  "s2.jpg",
+  "s3.jpg",
+  "s4.jpg"
+ ],
+ "slot": {
+  "id": "p046",
+  "when": "2027-01-09T10:00:00+05:30",
+  "type": "post",
+  "idx": 46,
+  "day": 9,
+  "date": "2027-01-09"
+ }
+}

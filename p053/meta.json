@@ -1,0 +1,24 @@
+{
+ "cat": "quote",
+ "slides": [
+  {
+   "kind": "quote",
+   "emoji": "🦢",
+   "a": "हंस दूध से पानी अलग करता है,",
+   "b": "आप सच से अफ़वाह अलग कीजिए।"
+  }
+ ],
+ "caption": "हंस दूध से पानी अलग करता है, आप सच से अफ़वाह अलग कीजिए।\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n\n💬 किसे भेजेंगे ये कथा? टैग करें 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #reelsindia",
+ "hook": "हंस दूध से पानी अलग करता है,",
+ "files": [
+  "s1.jpg"
+ ],
+ "slot": {
+  "id": "p053",
+  "when": "2027-01-09T20:15:00+05:30",
+  "type": "post",
+  "idx": 53,
+  "day": 9,
+  "date": "2027-01-09"
+ }
+}

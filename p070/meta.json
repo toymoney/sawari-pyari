@@ -1,0 +1,48 @@
+{
+ "cat": "sawari",
+ "slides": [
+  {
+   "kind": "title",
+   "tag": "Kaliya · Lord Krishna",
+   "emoji": "🐍",
+   "h": "Lord Krishna ने <b>Many-hooded serpent</b> को ही क्यों चुना?",
+   "s": "कथा जानने के लिए स्वाइप करें →",
+   "swipe": true
+  },
+  {
+   "kind": "story",
+   "k": "Kaliya की कथा",
+   "p": "The serpent Kaliya poisoned the Yamuna until young Krishna leapt in and danced on his hoods. Humbled, Kaliya left the river pure, and Krishna's footprints protect him from Garuda forever.",
+   "swipe": true
+  },
+  {
+   "kind": "guard",
+   "emoji": "🐍",
+   "k": "मान्यता है कि...",
+   "p1": "It removes poison, jealousy and negativity around you.",
+   "p2": "It turns an enemy into a protector.",
+   "mantra": "ॐ क्लीं कृष्णाय नमः",
+   "note": "कथाओं और लोक-मान्यताओं पर आधारित",
+   "swipe": true
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "caption": "🐍 Why did Lord Krishna choose the Many-hooded serpent? | Kaliya\n\nThe serpent Kaliya poisoned the Yamuna until young Krishna leapt in and danced on his hoods. Humbled, Kaliya left the river pure, and Krishna's footprints protect him from Garuda forever.\n\n✦ It removes poison, jealousy and negativity around you.\n✦ It turns an enemy into a protector.\n\n(कथाओं और मान्यताओं पर आधारित)\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n🛕 3D सवारी मूर्ति · ब्लैक या व्हाइट · फ्री डिलीवरी\n✨ मंत्रित सवारी: बेस पर मंत्र “ॐ क्लीं कृष्णाय नमः” + आपके नाम-गोत्र से 108 जाप\n\n💬 आपको इनमें से कौन सी कथा पता थी? 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #explorepage",
+ "hook": "Lord Krishna ने Many-hooded serpent को ही क्यों चुना?",
+ "files": [
+  "s1.jpg",
+  "s2.jpg",
+  "s3.jpg",
+  "s4.jpg"
+ ],
+ "slot": {
+  "id": "p070",
+  "when": "2027-01-11T14:00:00+05:30",
+  "type": "post",
+  "idx": 70,
+  "day": 11,
+  "date": "2027-01-11"
+ }
+}

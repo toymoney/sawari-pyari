@@ -1,0 +1,48 @@
+{
+ "cat": "sawari",
+ "slides": [
+  {
+   "kind": "title",
+   "tag": "Shasha · Chandra Dev",
+   "emoji": "🐇",
+   "h": "Chandra Dev ने <b>Hare</b> को ही क्यों चुना?",
+   "s": "कथा जानने के लिए स्वाइप करें →",
+   "swipe": true
+  },
+  {
+   "kind": "story",
+   "k": "Shasha की कथा",
+   "p": "The Moon is called Shashanka — the one who carries the hare — because the mark on its face is seen as a hare resting in Chandra's lap.",
+   "swipe": true
+  },
+  {
+   "kind": "guard",
+   "emoji": "🐇",
+   "k": "मान्यता है कि...",
+   "p1": "It cools emotions and protects mental peace.",
+   "p2": "It brings gentle luck in small daily matters.",
+   "mantra": "ॐ चन्द्राय नमः",
+   "note": "कथाओं और लोक-मान्यताओं पर आधारित",
+   "swipe": true
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "caption": "🐇 Why did Chandra Dev choose the Hare? | Shasha\n\nThe Moon is called Shashanka — the one who carries the hare — because the mark on its face is seen as a hare resting in Chandra's lap.\n\n✦ It cools emotions and protects mental peace.\n✦ It brings gentle luck in small daily matters.\n\n(कथाओं और मान्यताओं पर आधारित)\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n🛕 3D सवारी मूर्ति · ब्लैक या व्हाइट · फ्री डिलीवरी\n✨ मंत्रित सवारी: बेस पर मंत्र “ॐ चन्द्राय नमः” + आपके नाम-गोत्र से 108 जाप\n\n💬 अपनी सवारी कमेंट में लिखिए 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #explorepage",
+ "hook": "Chandra Dev ने Hare को ही क्यों चुना?",
+ "files": [
+  "s1.jpg",
+  "s2.jpg",
+  "s3.jpg",
+  "s4.jpg"
+ ],
+ "slot": {
+  "id": "p022",
+  "when": "2027-01-06T10:30:00+05:30",
+  "type": "post",
+  "idx": 22,
+  "day": 6,
+  "date": "2027-01-06"
+ }
+}
