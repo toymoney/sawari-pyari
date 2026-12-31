@@ -21,6 +21,8 @@ jobs:
           pip install --force-reinstall --no-deps --index-url https://download.pytorch.org/whl/cpu torch==2.5.1 torchaudio==2.5.1
           python -c "import torch, torchaudio; print(torch.__version__, torchaudio.__version__)"
       - name: Make Hindi voice-over
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
         run: |
           rm -rf tts/out && mkdir -p tts/out
           python tts/parler.py tts/out
