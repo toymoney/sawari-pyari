@@ -52,6 +52,7 @@ svg.sc *{transform-box:view-box}
 @keyframes scurryx{0%,100%{transform:translateX(0)}45%{transform:translateX(-60px)}50%{transform:translateX(-60px) scaleX(-1)}95%{transform:translateX(0) scaleX(-1)}}
 .reveal{opacity:0}.reveal.in{animation:rise .8s ease forwards}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1}}
+.mtbox{display:flex;gap:14px;align-items:flex-start;margin-top:16px;padding:14px 16px;border:2px solid var(--gold,#f2a51a);border-radius:16px;background:rgba(242,165,26,.10);cursor:pointer;line-height:1.45}.mtbox input{width:24px;height:24px;margin-top:3px;accent-color:#d8401f;flex:none}.mtbox em{font-style:normal;color:#d8401f;font-weight:700}
 </style>
 </head>
 <body>
@@ -1061,7 +1062,7 @@ $('res').innerHTML=`<div class="rc"><div class="rtop"><div class="aura"><span cl
 <div class="meter"><i id="mtr"></i></div>
 <div class="hint">Pain ${sev}/10 · impact wanted ${['gentle','strong','maximum'][imp/1.5]}${R.affWhy.length?' · chart stress: '+R.affWhy.join(', '):''}</div>
 <div class="shakti"><div class="sbox"><div class="hint">Recommended size</div><div class="v">${mm} mm</div><div>${TN[ti]} · ${ang(mm)}</div></div><div class="sbox"><div class="hint">Recommended colour</div><div class="v">${col}</div><div>${col==='Black'?'absorbs and shields — for protection':'attracts peace and blessings'}</div></div></div>
-<div class="cta"><span><b>${v.n} idols are hard to find in the market.</b><br>We 3D print yours at ${mm} mm in ${col.toLowerCase()} — ₹${PRICES[ti][1]}, free shipping.</span><a class="btn" href="#order">Get my Sawari</a></div>
+<div class="cta"><span><b>${v.n} idols are hard to find in the market.</b><br>We 3D print yours at ${mm} mm in ${col.toLowerCase()} — ₹${PRICES[ti][1]}, free shipping. Add ✨ <b>mantrit</b> (+₹151): its mantra on the base + 108 jaap in your name.</span><a class="btn" href="#order">Get my Sawari</a></div>
 </div></div>`;
 requestAnimationFrame(()=>requestAnimationFrame(()=>{const m=$('mtr');if(m)m.style.width=Math.round(score*10)+'%'}));
 drawOrder();
@@ -1072,6 +1073,8 @@ $('res').scrollIntoView({behavior:'smooth',block:'start'});
 // ---- order ----
 let qty=1,oid='';const API=window.SAWARI_API||'';
 const price=mm=>PRICES.find(p=>p[0]===mm)[1];
+const MANTRIT=151;const unit=()=>price(sel.mm)+(sel.mt?MANTRIT:0);const tot=()=>unit()*qty;
+const mtLine=()=>sel.mt?`Mantrit (+₹${MANTRIT}): "${V[sel.k].m}" on base · 108 jaap for ${sel.snm||addr.an||'—'}${sel.gotra?', gotra '+sel.gotra:''}`:'Plain print (not mantrit)';
 const STATES='Andhra Pradesh,Arunachal Pradesh,Assam,Bihar,Chhattisgarh,Goa,Gujarat,Haryana,Himachal Pradesh,Jharkhand,Karnataka,Kerala,Madhya Pradesh,Maharashtra,Manipur,Meghalaya,Mizoram,Nagaland,Odisha,Punjab,Rajasthan,Sikkim,Tamil Nadu,Telangana,Tripura,Uttar Pradesh,Uttarakhand,West Bengal,Andaman & Nicobar,Chandigarh,Dadra Nagar Haveli & Daman Diu,Delhi,Jammu & Kashmir,Ladakh,Lakshadweep,Puducherry'.split(',');
 const AF=[['an','Full name','name'],['ap','Mobile number (10 digits)','tel'],['a1','House no., building, street','address-line1'],['a2','Area / landmark','address-line2'],['ac','City / town','address-level2'],['apin','PIN code','postal-code']];
 let addr={};try{addr=JSON.parse(localStorage.getItem('sawari-addr')||'{}')}catch(_){}
@@ -1092,19 +1095,21 @@ function drawOrder(){
 const oc=$('ocard');
 if(!sel){oc.innerHTML=`<div class="need"><svg style="width:70px;height:70px;animation:pulse 2.5s infinite"><use href="#i-lotus"/></svg><h3 style="font-size:26px">First, reveal your Sawari</h3><p style="color:var(--soft)">Your Vahana is chosen from your birth chart. Find it, then order it here in your size and colour.</p><a class="btn" href="#find">Find my Sawari — free</a></div>`;drawRuler();return}
 if(!oid)oid=newId();
-const v=V[sel.k],tot=price(sel.mm)*qty;
-const upi=`upi://pay?pa=${UPI}&pn=${encodeURIComponent(PAYEE)}&am=${tot}&cu=INR&tn=${encodeURIComponent(oid+' Sawari '+v.en)}`;
+const v=V[sel.k],tt=tot();
+const upi=`upi://pay?pa=${UPI}&pn=${encodeURIComponent(PAYEE)}&am=${tt}&cu=INR&tn=${encodeURIComponent(oid+' Sawari '+v.en)}`;
 oc.innerHTML=`<h3 style="font-size:26px;margin-bottom:2px">${v.e} ${v.n} idol</h3><p class="hint" style="margin:0 0 12px">Order ${oid} · Sawari code ${code(sel.k)}</p>
 <div class="lab" style="margin-bottom:12px">Size</div>
 <div class="sizes">${PRICES.map(([mm,pr],i)=>`<button type="button" data-mm="${mm}" aria-pressed="${mm===sel.mm}">${mm===sel.rec?'<span class="rec">For you</span>':''}<b>${mm} mm</b>₹${pr}<small>${TN[i]} · ${ang(mm)}</small></button>`).join('')}</div>
 <div class="lab" style="margin:16px 0 8px">Colour</div>
 <div class="colors">${['Black','White'].map(c=>`<button type="button" data-c="${c}" aria-pressed="${c===sel.col}"><span class="sw" style="background:${c==='Black'?'#111':'#fafafa'}"></span>${c}</button>`).join('')}</div>
+<label class="mtbox" for="omt"><input type="checkbox" id="omt" ${sel.mt?'checked':''}><span><b>✨ मंत्रित सवारी · Mantrit Sawari <em>+₹${MANTRIT}</em></b><br>Its mantra <b lang="hi">${v.m}</b> printed on the base, and 108 jaap done in your name and gotra before it ships — a Sawari no local shop can give you.</span></label>
+${sel.mt?`<div class="addr" style="margin-top:8px"><div class="f"><label for="osnm">Jaap in whose name? (sankalp)</label><input id="osnm" value="${esc(sel.snm||addr.an||'')}"></div><div class="f"><label for="ogot">Gotra (leave blank if unknown)</label><input id="ogot" value="${esc(sel.gotra||'')}"></div></div>`:''}
 <div class="f" style="margin-top:16px;max-width:160px"><label for="oqty">Quantity</label><input id="oqty" type="number" min="1" max="20" value="${qty}"></div>
-<div class="total"><span class="free"><i>🚚</i> Free shipping all over India</span><b>₹${tot}</b></div>
+<div class="total"><span class="free"><i>🚚</i> Free shipping all over India</span><b>₹${tt}</b></div>
 <div class="lab" style="margin-top:18px">Step 1 · Delivery address</div>
 <div class="addr">${AF.map(([id,l,ac])=>`<div class="f"><label for="${id}">${l}</label><input id="${id}" autocomplete="${ac}" ${id==='ap'||id==='apin'?'inputmode="numeric"':''} value="${esc(addr[id]||'')}"></div>`).join('')}
 <div class="f"><label for="ast">State</label><select id="ast" autocomplete="address-level1"><option value="">Choose state</option>${STATES.map(s=>`<option${addr.ast===s?' selected':''}>${s}</option>`).join('')}</select></div></div>
-<div class="lab" style="margin-top:6px">Step 2 · Pay ₹${tot} by UPI</div>
+<div class="lab" style="margin-top:6px">Step 2 · Pay ₹${tt} by UPI</div>
 <div class="pay"><div class="qr" id="qr"></div><div><div class="hint">Scan with GPay, PhonePe, Paytm or any UPI app, or pay to</div><div class="upi">${UPI}</div><button class="btn ghost" type="button" id="cpu" style="min-height:44px;margin-top:8px">Copy UPI ID</button><p style="margin:10px 0 0"><a href="${upi}">Open UPI app on this phone</a></p></div></div>
 <div class="lab">Step 3 · Your order card & Sawari report</div>
 <p class="hint" style="margin:2px 0 8px">Save the order card (it shows your Sawari) and attach it with your payment screenshot on WhatsApp. On a phone you can also press and hold the picture to save it.</p>
@@ -1124,8 +1129,8 @@ ${API?`<div class="lab">Step 4 · Place your order</div>
 try{const qr=qrcode(0,'M');qr.addData(upi);qr.make();$('qr').innerHTML=qr.createSvgTag({cellSize:4,margin:1,scalable:true})}catch(_){$('qr').textContent='UPI'}
 refreshWA();renderCard();drawRuler();
 }
-function waText(){const v=V[sel.k],tot=price(sel.mm)*qty;
-return `🙏 Namaste BDCreations,\nNew Sawari order ${oid}\n\n${v.e} Sawari: ${v.n} — ${v.en} (code ${code(sel.k)})\nBlessed by: ${v.d}\nSize: ${sel.mm} mm (${ang(sel.mm)})\nColour: ${sel.col}\nQuantity: ${qty}\nAmount paid: ₹${tot} by UPI to ${UPI}\n\nDeliver to:\n${addrText()}\n\nI am attaching my payment screenshot and order card.`}
+function waText(){const v=V[sel.k],tt=tot();
+return `🙏 Namaste BDCreations,\nNew Sawari order ${oid}\n\n${v.e} Sawari: ${v.n} — ${v.en} (code ${code(sel.k)})\nBlessed by: ${v.d}\nSize: ${sel.mm} mm (${ang(sel.mm)})\nColour: ${sel.col}\nQuantity: ${qty}\n${mtLine()}\nAmount paid: ₹${tt} by UPI to ${UPI}\n\nDeliver to:\n${addrText()}\n\nI am attaching my payment screenshot and order card.`}
 function refreshWA(){const a=$('wa');if(!a)return;const e=addrErr();$('aerr').textContent=e?e+' (needed before sending)':'';a.setAttribute('aria-disabled',e?'true':'false');a.style.opacity=e?.55:1;a.href=e?'#':`https://wa.me/${WA}?text=${encodeURIComponent(waText())}`}
 let cardT=0;function renderCard(){clearTimeout(cardT);cardT=setTimeout(()=>{const c=drawCard();if(c&&$('ocimg'))$('ocimg').src=c.toDataURL('image/png')},120)}
 function wrap(ctx,t,x,y,w,lh){const words=String(t).split(' ');let line='';for(const wd of words){const tt=line?line+' '+wd:wd;if(ctx.measureText(tt).width>w&&line){ctx.fillText(line,x,y);y+=lh;line=wd}else line=tt}if(line){ctx.fillText(line,x,y);y+=lh}return y}
@@ -1144,8 +1149,8 @@ x.fillStyle='#f7cf86';x.font=`32px ${FF}`;x.fillText(`${oid}   ·   Sawari code 
 idol(x,v,W/2,470,230,sel.col);
 x.textAlign='center';x.fillStyle='#fff';x.font=`700 78px ${FF}`;x.fillText(`${v.n} — ${v.en}`,W/2,800);
 x.fillStyle='#f7cf86';x.font=`36px ${FF}`;x.fillText(`Blessed by ${v.d}`,W/2,852);x.textAlign='left';
-const rows=[['Size',`${sel.mm} mm (${ang(sel.mm)})`],['Colour',sel.col],['Quantity',String(qty)],['Amount',`₹${price(sel.mm)*qty} · paid by UPI`]];
-x.font=`600 36px ${FF}`;rows.forEach(([a,b],i)=>{const yy=930+i*56;x.fillStyle='#d9c0a6';x.fillText(a,90,yy);x.fillStyle='#fff';x.fillText(b,330,yy)});
+const rows=[['Size',`${sel.mm} mm (${ang(sel.mm)})`],['Colour',sel.col],['Quantity',String(qty)],['Mantrit',sel.mt?`Yes · 108 jaap for ${sel.snm||addr.an||'you'}`:'No'],['Amount',`₹${tot()} · paid by UPI`]];
+x.font=`600 36px ${FF}`;rows.forEach(([a,b],i)=>{const yy=915+i*52;x.fillStyle='#d9c0a6';x.fillText(a,90,yy);x.fillStyle='#fff';x.fillText(b,330,yy)});
 x.fillStyle='#f2a51a';x.font=`600 34px ${FF}`;x.fillText('Deliver to',90,1180);
 x.fillStyle='#fff';x.font=`30px ${FF}`;const at=addrErr()?'Address not filled yet':addrText().replace(/\n/g,' · ');wrap(x,at,90,1228,W-180,40);
 return c;
@@ -1165,7 +1170,7 @@ sec(`The legend of the ${v.en}`,v.st);
 sec(`How your ${v.n} protects you`,v.pr.map(p=>'• '+p).concat([`• Place it facing ${P[v.p].dir}, the direction of ${P[v.p].n}.`]));
 sec('Mantra (chant 108 times while placing it)',v.m);
 sec('Install on',`A ${P[v.p].day} morning — offer water, a diya and a flower, then place it facing ${P[v.p].dir}.`);
-sec('Your idol',[`${sel.mm} mm (${ang(sel.mm)}) · ${sel.col} · Qty ${qty} · ₹${price(sel.mm)*qty} · free shipping`]);
+sec('Your idol',[`${sel.mm} mm (${ang(sel.mm)}) · ${sel.col} · Qty ${qty} · ₹${tot()} · free shipping`,mtLine()]);
 sec('Deliver to',addrErr()?['Address not filled yet']:addrText().split('\n'));
 x.fillStyle='#6d4b42';x.font=`24px ${FF}`;y=wrap(x,'Sawari by BDCreations · Custom 3D printed Vahana idols · Orders on WhatsApp +91 63762 88518. Astrological guidance is for devotion and reflection; for health, legal or money matters please also consult a qualified professional.',70,y+10,W-140,34);
 const out=document.createElement('canvas');out.width=W;out.height=y+40;const o=out.getContext('2d');o.drawImage(c,0,0);return out;
@@ -1196,7 +1201,7 @@ const shot=$('pshot').files[0];if(!shot){$('aerr').textContent='Please add your 
 if(shot.size>8e6){$('aerr').textContent='Screenshot is too large (max 8 MB).';return}
 $('aerr').textContent='';btn.disabled=true;btn.textContent='Sending your order…';
 try{const v=V[sel.k],fd=new FormData();
-fd.append('data',JSON.stringify({id:oid,code:code(sel.k),sawari:`${v.n} — ${v.en}`,deity:v.d,emoji:v.e,size:sel.mm,colour:sel.col,qty,amount:price(sel.mm)*qty,utr:$('putr').value.trim(),name:addr.an,phone:(addr.ap||'').replace(/\D/g,'').slice(-10),address:addrText(),reading:lastR?`${lastR.nm||'-'} · ${lastR.born} · ${lastR.place} · ${NAK[lastR.nk]} · ${lastR.iss[0]}`:''}));
+fd.append('data',JSON.stringify({id:oid,code:code(sel.k),sawari:`${v.n} — ${v.en}`,deity:v.d,emoji:v.e,size:sel.mm,colour:sel.col,qty,amount:tot(),mantrit:sel.mt?{mantra:V[sel.k].m,name:sel.snm||addr.an||'',gotra:sel.gotra||''}:null,utr:$('putr').value.trim(),name:addr.an,phone:(addr.ap||'').replace(/\D/g,'').slice(-10),address:addrText(),reading:lastR?`${lastR.nm||'-'} · ${lastR.born} · ${lastR.place} · ${NAK[lastR.nk]} · ${lastR.iss[0]}`:''}));
 fd.append('card',await toBlob(drawCard()),'card.png');fd.append('report',jpegPdf(drawReport()),'report.pdf');fd.append('shot',shot,'payment.jpg');
 const r=await fetch(API,{method:'POST',body:fd}).then(x=>x.json()).catch(()=>({ok:false}));
 if(r.ok){$('pmsg').style.color='#2f8f4e';$('pmsg').textContent=`🙏 Order ${oid} received! We'll confirm on WhatsApp soon.`;btn.textContent='Order placed ✓'}
@@ -1208,7 +1213,7 @@ function drawRuler(){
 const v=sel?V[sel.k]:V.mouse,mm=sel?sel.mm:150,col=sel?sel.col:'Black',H=300,px=mm/250*H;
 $('ruler').innerHTML=[0,50,100,150,200,250].map(m=>`<span class="tk" style="bottom:${m/250*100}%">${m}</span>`).join('')+
 `<div class="fig" style="height:${px}px;width:${Math.max(70,px*.8)}px"><div class="ido" style="background:${col==='Black'?'#161616':'#f3f3f3'};box-shadow:0 0 0 2px var(--line)"><span style="font-size:${px*.55}px;filter:${col==='Black'?'grayscale(1) brightness(.4) contrast(1.3)':'grayscale(1) brightness(1.6)'}">${sel?v.e:'?'}</span></div></div><div class="phone" style="height:${150/250*H}px" title="Phone, about 150 mm"></div>`;
-$('sizeTxt').textContent=sel?`${v.n} · ${mm} mm · ${col} · ₹${price(mm)*qty}`:'Your idol appears here after you find your Sawari.';
+$('sizeTxt').textContent=sel?`${v.n} · ${mm} mm · ${col} · ₹${tot()}`:'Your idol appears here after you find your Sawari.';
 }
 $('ocard').addEventListener('click',async e=>{
 const b=e.target.closest('button,a');if(!b||!sel)return;
@@ -1220,8 +1225,8 @@ else if(b.id==='place'){placeOrder(b)}
 else if(b.id==='dlpdf'){saveFile(`Sawari ${oid} report.pdf`,jpegPdf(drawReport()))}
 else if(b.id==='wa'&&addrErr()){e.preventDefault();$('aerr').textContent=addrErr();const f=AF.find(([id])=>!(addr[id]||'').trim())||['ast'];$(f[0])?.focus()}
 });
-$('ocard').addEventListener('input',e=>{const id=e.target.id;if(id==='oqty')return;if(AF.some(a=>a[0]===id)||id==='ast'){addr[id]=e.target.value;saveAddr();refreshWA();renderCard()}});
-$('ocard').addEventListener('change',e=>{if(e.target.id==='oqty'){qty=Math.max(1,Math.min(20,parseInt(e.target.value)||1));drawOrder()}else if(e.target.id==='ast'){addr.ast=e.target.value;saveAddr();refreshWA();renderCard()}});
+$('ocard').addEventListener('input',e=>{const id=e.target.id;if(id==='oqty')return;if(id==='osnm'||id==='ogot'){sel[id==='osnm'?'snm':'gotra']=e.target.value.trim();refreshWA();renderCard();return}if(AF.some(a=>a[0]===id)||id==='ast'){addr[id]=e.target.value;saveAddr();refreshWA();renderCard()}});
+$('ocard').addEventListener('change',e=>{if(e.target.id==='omt'){sel.mt=e.target.checked;drawOrder();return}if(e.target.id==='oqty'){qty=Math.max(1,Math.min(20,parseInt(e.target.value)||1));drawOrder()}else if(e.target.id==='ast'){addr.ast=e.target.value;saveAddr();refreshWA();renderCard()}});
 drawOrder();
 
 // reveal + timeline
