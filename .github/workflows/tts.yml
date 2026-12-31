@@ -1,0 +1,40 @@
+name: hindi-voice
+on:
+  push:
+    branches: [reels]
+    paths: ["tts/lines.txt"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: reels }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - name: Install Piper
+        run: pip install piper-tts==1.2.0 || pip install piper-tts
+      - name: Make Hindi voice-over
+        run: |
+          set -x
+          mkdir -p tts/out
+          B=https://huggingface.co/rhasspy/piper-voices/resolve/main/hi/hi_IN
+          for V in pratham priyamvada rohan; do
+            for Q in medium high low; do
+              if curl -fsSL -o v.onnx "$B/$V/$Q/hi_IN-$V-$Q.onnx" && curl -fsSL -o v.onnx.json "$B/$V/$Q/hi_IN-$V-$Q.onnx.json"; then
+                curl -fsSL "$B/$V/$Q/MODEL_CARD" -o "tts/out/$V-MODEL_CARD.txt" || true
+                while IFS='|' read -r id text; do
+                  [ -z "$id" ] && continue
+                  echo "$text" | piper --model v.onnx --output_file "tts/out/$V-$id.wav" --length_scale 1.05 --sentence_silence 0.25 || echo "piper failed $V $id"
+                done < tts/lines.txt
+                break
+              fi
+            done
+          done
+          ls -la tts/out
+      - name: Save audio
+        run: |
+          git config user.name "sawari-bot"; git config user.email "sawari-bot@users.noreply.github.com"
+          git add tts/out && git commit -m "Hindi voice-over" && git push || echo "nothing to commit"
