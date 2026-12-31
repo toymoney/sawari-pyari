@@ -15,7 +15,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#120306;font-fam
 #vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,transparent 45%,rgba(0,0,0,.75) 100%)}
 #brand{position:absolute;top:120px;left:0;right:0;text-align:center;font-family:Yatra;font-size:44px;color:#ffd36b;opacity:.9;letter-spacing:2px}
 #bar{position:absolute;top:0;left:0;height:10px;background:linear-gradient(90deg,#ffb02e,#ff4d4d)}
-#stage{position:absolute;left:70px;right:70px;top:300px;height:1150px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+#stage{position:absolute;left:70px;right:70px;top:260px;height:960px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
 #hero{font-size:400px;line-height:1;filter:drop-shadow(0 20px 40px rgba(0,0,0,.6))}
 #rays{position:absolute;left:50%;top:50%;width:1300px;height:1300px;margin:-650px 0 0 -650px;opacity:0}
 #name{font-family:Yatra;font-size:120px;color:#ffd36b;text-shadow:0 6px 0 #6b2a00,0 0 40px rgba(255,180,60,.5);margin-top:10px}
@@ -23,12 +23,14 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#120306;font-fam
 #txt .w{display:inline-block;margin:0 .16em;opacity:0}
 #txt .hl{color:#ffd36b}
 #card{padding:50px 46px;border-radius:40px;background:rgba(40,8,12,.72);border:3px solid rgba(255,211,107,.55)}
+#low{position:absolute;left:0;right:0;top:1180px;text-align:center;font-size:300px;opacity:0;filter:drop-shadow(0 20px 40px rgba(0,0,0,.6))}
 #mini{position:absolute;top:210px;right:80px;font-size:150px;opacity:0}
 #cta{display:none;flex-direction:column;align-items:center;gap:40px}
 #url{font-weight:800;font-size:92px;color:#2a0609;background:linear-gradient(90deg,#ffe29a,#ffb02e);padding:26px 60px;border-radius:999px;box-shadow:0 0 60px rgba(255,176,46,.6)}
 #bio{font-weight:800;font-size:64px}
 /* cover */
-body.cover #brand,body.cover #bar,body.cover #mini{display:none}
+body.cover #brand,body.cover #bar,body.cover #low{position:absolute;left:0;right:0;top:1180px;text-align:center;font-size:300px;opacity:0;filter:drop-shadow(0 20px 40px rgba(0,0,0,.6))}
+#mini{display:none}
 #cv{display:none;position:absolute;left:60px;right:60px;top:330px;height:1260px;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:30px}
 body.cover #cv{display:flex}body.cover #stage{display:none}
 #cvt{font-weight:800;font-size:132px;line-height:1.12;color:#fff200;-webkit-text-stroke:6px #000;paint-order:stroke fill;text-shadow:0 10px 0 #000}
@@ -41,7 +43,7 @@ body.cover #cv{display:flex}body.cover #stage{display:none}
 <div id="parts"></div>
 <svg id="rays" viewBox="-100 -100 200 200"><g id="rg"></g></svg>
 <div id="stage"><div id="heroWrap" style="display:none;position:relative;text-align:center"><div id="hero"></div><div id="name"></div></div><div id="card"><div id="txt"></div></div><div id="cta"><div id="url">sawaripyari.in</div><div id="bio">🔗 लिंक बायो में</div></div></div>
-<div id="mini"></div>
+<div id="mini"></div><div id="low"></div>
 <div id="vig"></div><div id="flash"></div>
 <div id="brand">सवारी प्यारी</div><div id="bar"></div>
 <div id="cv"><div id="cvemo"></div><div id="cvt"></div><div id="cvsub">पूरी कहानी देखें ▶</div><div id="cvbrand">सवारी प्यारी</div></div>
@@ -65,7 +67,7 @@ function layoutText(t,seg){
   if(tx.dataset.seg!=String(seg.i)){tx.dataset.seg=seg.i;tx.innerHTML='';words=[];
     const ws=seg.text.split(/\s+/);let tot=ws.reduce((a,w)=>a+w.length,0),acc=0;
     ws.forEach(w=>{const s=document.createElement('span');s.className='w'+(HL.test(w)?' hl':'');s.textContent=w;tx.appendChild(s);words.push({el:s,at:seg.start+(seg.end-seg.start)*0.82*(acc/tot)});acc+=w.length})}
-  words.forEach(o=>{const k=easeOut((t-o.at)/0.18);o.el.style.opacity=k;o.el.style.transform=`translateY(${(1-k)*40}px) scale(${1+(1-k)*.35})`});
+  words.forEach(o=>{const k=easeOut((t-o.at)/0.18);o.el.style.opacity=(S.kar?.28+.72*k:k);o.el.style.transform=S.kar?`scale(${1+Math.max(0,1-Math.abs(t-o.at-.09)/.18)*.12})`:`translateY(${(1-k)*40}px) scale(${1+(1-k)*.35})`});
 }
 function render(t){
   const segs=S.segs;let seg=segs[segs.length-1];for(const s of segs){if(t<s.end){seg=s;break}}
@@ -89,12 +91,14 @@ function render(t){
   }else if(k==='cta'){hw.style.display='none';card.style.display='none';cta.style.display='flex';$('rays').style.opacity=.5;$('rays').style.transform=`rotate(${t*25}deg)`;
     $('url').style.transform=`scale(${1+Math.sin(t*6)*.04})`;$('mini').style.opacity=1;$('mini').textContent=S.emoji;
     // show cta words as text too
-    card.style.display='block';layoutText(t,seg);$('txt').style.fontSize='58px';
+    card.style.display='block';S.kar=true;layoutText(t,seg);$('txt').style.fontSize='58px';
   }else{hw.style.display='none';cta.style.display='none';card.style.display='block';$('rays').style.opacity=0;
     $('txt').style.fontSize=(k==='hook'?'96px':k==='twist'?'84px':'70px');
     card.style.background=(k==='hook'||k==='twist')?'transparent':'rgba(40,8,12,.72)';card.style.border=(k==='hook'||k==='twist')?'none':'3px solid rgba(255,211,107,.55)';
     $('mini').style.opacity=(k==='myth'||k==='belief')?1:0;$('mini').textContent=S.emoji;$('mini').style.transform=`rotate(${Math.sin(t*2)*8}deg)`;
-    layoutText(t,seg)}
+    S.kar=!(k==='hook');layoutText(t,seg);
+    $('low').style.opacity=(k==='myth'||k==='belief')?.95:0;$('low').textContent=S.emoji;$('low').style.transform=`translateY(${Math.sin(t*1.6)*14}px) scale(${1+Math.sin(t*.9)*.03})`}
+  if(k!=='myth'&&k!=='belief')$('low').style.opacity=0;
 }
 function cover(spec){document.body.classList.add('cover');$('cvt').textContent=spec.cover;$('cvemo').textContent=spec.emoji;
   $('bg').style.background='radial-gradient(circle at 50% 42%,#b3202c,#1a0306 75%)';$('rays').style.opacity=.7;$('rays').style.transform='scale(1.2)';$('mand').style.opacity=.22;

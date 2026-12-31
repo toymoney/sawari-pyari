@@ -40,8 +40,8 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
         run: |
           ONLY="${{ github.event.inputs.only }}"
-          [ -z "$ONLY" ] && [ -f ig/produce_request.txt ] && [ "${{ github.event_name }}" = "push" ] && ONLY="$(tr -d ' \n' < ig/produce_request.txt)"
-          python ig/produce.py media_wt --days 2 ${ONLY:+--only $ONLY}
+          [ -z "$ONLY" ] && [ -f ig/produce_request.txt ] && [ "${{ github.event_name }}" = "push" ] && ONLY="$(tr -d ' \n!' < ig/produce_request.txt)"; grep -q '!' ig/produce_request.txt && FORCE=--force
+          python ig/produce.py media_wt --days 2 ${ONLY:+--only $ONLY} $FORCE
       - name: Save media
         run: |
           cd media_wt && git add -A && (git commit -qm "media $(date -u +%F_%H%M)" && git push -q origin HEAD:media) || echo "nothing new"
