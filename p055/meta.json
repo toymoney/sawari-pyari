@@ -1,0 +1,48 @@
+{
+ "cat": "sawari",
+ "slides": [
+  {
+   "kind": "title",
+   "tag": "Baka · Maa Bagalamukhi",
+   "emoji": "🪿",
+   "h": "Maa Bagalamukhi ने <b>Crane</b> को ही क्यों चुना?",
+   "s": "कथा जानने के लिए स्वाइप करें →",
+   "swipe": true
+  },
+  {
+   "kind": "story",
+   "k": "Baka की कथा",
+   "p": "Maa Bagalamukhi, one of the ten Mahavidyas, is shown with a crane. She is worshipped to silence enemies and win court cases — she seized the tongue of the demon Madan.",
+   "swipe": true
+  },
+  {
+   "kind": "guard",
+   "emoji": "🪿",
+   "k": "मान्यता है कि...",
+   "p1": "It silences gossip, false accusations and enemies.",
+   "p2": "It helps win arguments and legal battles.",
+   "mantra": "ॐ ह्लीं बगलामुख्यै नमः",
+   "note": "कथाओं और लोक-मान्यताओं पर आधारित",
+   "swipe": true
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "caption": "🪿 Why did Maa Bagalamukhi choose the Crane? | Baka\n\nMaa Bagalamukhi, one of the ten Mahavidyas, is shown with a crane. She is worshipped to silence enemies and win court cases — she seized the tongue of the demon Madan.\n\n✦ It silences gossip, false accusations and enemies.\n✦ It helps win arguments and legal battles.\n\n(कथाओं और मान्यताओं पर आधारित)\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n🛕 3D सवारी मूर्ति · ब्लैक या व्हाइट · फ्री डिलीवरी\n✨ मंत्रित सवारी: बेस पर मंत्र “ॐ ह्लीं बगलामुख्यै नमः” + आपके नाम-गोत्र से 108 जाप\n\n💬 आपको इनमें से कौन सी कथा पता थी? 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #reelsindia",
+ "hook": "Maa Bagalamukhi ने Crane को ही क्यों चुना?",
+ "files": [
+  "s1.jpg",
+  "s2.jpg",
+  "s3.jpg",
+  "s4.jpg"
+ ],
+ "slot": {
+  "id": "p055",
+  "when": "2027-01-10T07:15:00+05:30",
+  "type": "post",
+  "idx": 55,
+  "day": 10,
+  "date": "2027-01-10"
+ }
+}

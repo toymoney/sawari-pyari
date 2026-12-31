@@ -1,0 +1,48 @@
+{
+ "cat": "sawari",
+ "slides": [
+  {
+   "kind": "title",
+   "tag": "Shyama Shabala · Yama Dharmaraja",
+   "emoji": "🐕",
+   "h": "Yama Dharmaraja ने <b>Yama's two dogs</b> को ही क्यों चुना?",
+   "s": "कथा जानने के लिए स्वाइप करें →",
+   "swipe": true
+  },
+  {
+   "kind": "story",
+   "k": "Shyama Shabala की कथा",
+   "p": "The Rigveda speaks of Yama's two four-eyed dogs, Shyama and Shabala, who guard the path of the ancestors and keep the righteous safe on their way.",
+   "swipe": true
+  },
+  {
+   "kind": "guard",
+   "emoji": "🐕",
+   "k": "मान्यता है कि...",
+   "p1": "They guard long life and keep untimely danger away.",
+   "p2": "They bless the ancestors and calm Pitru dosha.",
+   "mantra": "ॐ यमाय नमः",
+   "note": "कथाओं और लोक-मान्यताओं पर आधारित",
+   "swipe": true
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "caption": "🐕 Why did Yama Dharmaraja choose the Yama's two dogs? | Shyama Shabala\n\nThe Rigveda speaks of Yama's two four-eyed dogs, Shyama and Shabala, who guard the path of the ancestors and keep the righteous safe on their way.\n\n✦ They guard long life and keep untimely danger away.\n✦ They bless the ancestors and calm Pitru dosha.\n\n(कथाओं और मान्यताओं पर आधारित)\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n🛕 3D सवारी मूर्ति · ब्लैक या व्हाइट · फ्री डिलीवरी\n✨ मंत्रित सवारी: बेस पर मंत्र “ॐ यमाय नमः” + आपके नाम-गोत्र से 108 जाप\n\n💬 आपको इनमें से कौन सी कथा पता थी? 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #reelsindia",
+ "hook": "Yama Dharmaraja ने Yama's two dogs को ही क्यों चुना?",
+ "files": [
+  "s1.jpg",
+  "s2.jpg",
+  "s3.jpg",
+  "s4.jpg"
+ ],
+ "slot": {
+  "id": "p065",
+  "when": "2027-01-10T22:45:00+05:30",
+  "type": "post",
+  "idx": 65,
+  "day": 10,
+  "date": "2027-01-10"
+ }
+}

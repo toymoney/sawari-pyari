@@ -1,0 +1,24 @@
+{
+ "cat": "quote",
+ "slides": [
+  {
+   "kind": "quote",
+   "emoji": "🔮",
+   "a": "आपकी सवारी कौन सी है?",
+   "b": "जन्म-तारीख़ से जानिए — sawaripyari.in"
+  }
+ ],
+ "caption": "आपकी सवारी कौन सी है? जन्म-तारीख़ से जानिए — sawaripyari.in\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n\n💬 1 से 10 — ये कथा कितनी पसंद आई? 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #reelsindia",
+ "hook": "आपकी सवारी कौन सी है?",
+ "files": [
+  "s1.jpg"
+ ],
+ "slot": {
+  "id": "p089",
+  "when": "2027-01-13T09:00:00+05:30",
+  "type": "post",
+  "idx": 89,
+  "day": 13,
+  "date": "2027-01-13"
+ }
+}

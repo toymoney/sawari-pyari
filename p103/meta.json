@@ -1,0 +1,48 @@
+{
+ "cat": "sawari",
+ "slides": [
+  {
+   "kind": "title",
+   "tag": "Mashak · Hanuman ji",
+   "emoji": "🦟",
+   "h": "Hanuman ji ने <b>Tiny form</b> को ही क्यों चुना?",
+   "s": "कथा जानने के लिए स्वाइप करें →",
+   "swipe": true
+  },
+  {
+   "kind": "story",
+   "k": "Mashak की कथा",
+   "p": "To enter Lanka unseen, Hanuman took a form as small as a mosquito — masak samaan roop, says the Ramcharitmanas.",
+   "swipe": true
+  },
+  {
+   "kind": "guard",
+   "emoji": "🦟",
+   "k": "मान्यता है कि...",
+   "p1": "It gets you into places that seem closed — offices, embassies, new markets.",
+   "p2": "It gives success through humility.",
+   "mantra": "ॐ हं हनुमते नमः",
+   "note": "कथाओं और लोक-मान्यताओं पर आधारित",
+   "swipe": true
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "caption": "🦟 Why did Hanuman ji choose the Tiny form? | Mashak\n\nTo enter Lanka unseen, Hanuman took a form as small as a mosquito — masak samaan roop, says the Ramcharitmanas.\n\n✦ It gets you into places that seem closed — offices, embassies, new markets.\n✦ It gives success through humility.\n\n(कथाओं और मान्यताओं पर आधारित)\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n🛕 3D सवारी मूर्ति · ब्लैक या व्हाइट · फ्री डिलीवरी\n✨ मंत्रित सवारी: बेस पर मंत्र “ॐ हं हनुमते नमः” + आपके नाम-गोत्र से 108 जाप\n\n💬 किसे भेजेंगे ये कथा? टैग करें 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #reelsindia",
+ "hook": "Hanuman ji ने Tiny form को ही क्यों चुना?",
+ "files": [
+  "s1.jpg",
+  "s2.jpg",
+  "s3.jpg",
+  "s4.jpg"
+ ],
+ "slot": {
+  "id": "p103",
+  "when": "2027-01-14T14:00:00+05:30",
+  "type": "post",
+  "idx": 103,
+  "day": 14,
+  "date": "2027-01-14"
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "cat": "quote",
+ "slides": [
+  {
+   "kind": "quote",
+   "emoji": "🐂",
+   "a": "हर देवता अकेला नहीं चलता —",
+   "b": "उसकी सवारी उसका सबसे बड़ा भक्त है।"
+  }
+ ],
+ "caption": "हर देवता अकेला नहीं चलता — उसकी सवारी उसका सबसे बड़ा भक्त है।\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n\n💬 अपनी सवारी कमेंट में लिखिए 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #reelsindia",
+ "hook": "हर देवता अकेला नहीं चलता —",
+ "files": [
+  "s1.jpg"
+ ],
+ "slot": {
+  "id": "p017",
+  "when": "2027-01-05T15:30:00+05:30",
+  "type": "post",
+  "idx": 17,
+  "day": 5,
+  "date": "2027-01-05"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "cat": "sawari",
+ "slides": [
+  {
+   "kind": "title",
+   "tag": "Gridhra · Ketu",
+   "emoji": "🪶",
+   "h": "Ketu ने <b>Vulture</b> को ही क्यों चुना?",
+   "s": "कथा जानने के लिए स्वाइप करें →",
+   "swipe": true
+  },
+  {
+   "kind": "story",
+   "k": "Gridhra की कथा",
+   "p": "Ketu, the headless half of the demon Svarbhanu, rides a vulture that sees from great heights. Ketu brings sudden turns, detachment and moksha.",
+   "swipe": true
+  },
+  {
+   "kind": "guard",
+   "emoji": "🪶",
+   "k": "मान्यता है कि...",
+   "p1": "It shields you from Ketu's sudden shocks and losses.",
+   "p2": "It cuts attachments that hold you back.",
+   "mantra": "ॐ कें केतवे नमः",
+   "note": "कथाओं और लोक-मान्यताओं पर आधारित",
+   "swipe": true
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "caption": "🪶 Why did Ketu choose the Vulture? | Gridhra\n\nKetu, the headless half of the demon Svarbhanu, rides a vulture that sees from great heights. Ketu brings sudden turns, detachment and moksha.\n\n✦ It shields you from Ketu's sudden shocks and losses.\n✦ It cuts attachments that hold you back.\n\n(कथाओं और मान्यताओं पर आधारित)\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n🛕 3D सवारी मूर्ति · ब्लैक या व्हाइट · फ्री डिलीवरी\n✨ मंत्रित सवारी: बेस पर मंत्र “ॐ कें केतवे नमः” + आपके नाम-गोत्र से 108 जाप\n\n💬 1 से 10 — ये कथा कितनी पसंद आई? 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #explorepage",
+ "hook": "Ketu ने Vulture को ही क्यों चुना?",
+ "files": [
+  "s1.jpg",
+  "s2.jpg",
+  "s3.jpg",
+  "s4.jpg"
+ ],
+ "slot": {
+  "id": "p034",
+  "when": "2027-01-08T09:15:00+05:30",
+  "type": "post",
+  "idx": 34,
+  "day": 8,
+  "date": "2027-01-08"
+ }
+}

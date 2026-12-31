@@ -1,0 +1,48 @@
+{
+ "cat": "sawari",
+ "slides": [
+  {
+   "kind": "title",
+   "tag": "Aja · Pushan · Aja Ekapada",
+   "emoji": "🐐",
+   "h": "Pushan · Aja Ekapada ने <b>Goat</b> को ही क्यों चुना?",
+   "s": "कथा जानने के लिए स्वाइप करें →",
+   "swipe": true
+  },
+  {
+   "kind": "story",
+   "k": "Aja की कथा",
+   "p": "Pushan, guardian of roads and travellers, rides a chariot drawn by goats. He finds lost cattle and guides every traveller safely on the path.",
+   "swipe": true
+  },
+  {
+   "kind": "guard",
+   "emoji": "🐐",
+   "k": "मान्यता है कि...",
+   "p1": "Safe roads and travel.",
+   "p2": "It helps find lost things and the right path.",
+   "mantra": "ॐ पूष्णे नमः",
+   "note": "कथाओं और लोक-मान्यताओं पर आधारित",
+   "swipe": true
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "caption": "🐐 Why did Pushan · Aja Ekapada choose the Goat? | Aja\n\nPushan, guardian of roads and travellers, rides a chariot drawn by goats. He finds lost cattle and guides every traveller safely on the path.\n\n✦ Safe roads and travel.\n✦ It helps find lost things and the right path.\n\n(कथाओं और मान्यताओं पर आधारित)\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n🛕 3D सवारी मूर्ति · ब्लैक या व्हाइट · फ्री डिलीवरी\n✨ मंत्रित सवारी: बेस पर मंत्र “ॐ पूष्णे नमः” + आपके नाम-गोत्र से 108 जाप\n\n💬 अपनी सवारी कमेंट में लिखिए 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #explorepage",
+ "hook": "Pushan · Aja Ekapada ने Goat को ही क्यों चुना?",
+ "files": [
+  "s1.jpg",
+  "s2.jpg",
+  "s3.jpg",
+  "s4.jpg"
+ ],
+ "slot": {
+  "id": "p052",
+  "when": "2027-01-09T18:30:00+05:30",
+  "type": "post",
+  "idx": 52,
+  "day": 9,
+  "date": "2027-01-09"
+ }
+}

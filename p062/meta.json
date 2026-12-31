@@ -1,0 +1,24 @@
+{
+ "cat": "quote",
+ "slides": [
+  {
+   "kind": "quote",
+   "emoji": "🐿️",
+   "a": "गिलहरी का योगदान छोटा था,",
+   "b": "पर राम जी ने उसे कभी नहीं भुलाया।"
+  }
+ ],
+ "caption": "गिलहरी का योगदान छोटा था, पर राम जी ने उसे कभी नहीं भुलाया।\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n\n💬 अपनी सवारी कमेंट में लिखिए 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #explorepage",
+ "hook": "गिलहरी का योगदान छोटा था,",
+ "files": [
+  "s1.jpg"
+ ],
+ "slot": {
+  "id": "p062",
+  "when": "2027-01-10T17:45:00+05:30",
+  "type": "post",
+  "idx": 62,
+  "day": 10,
+  "date": "2027-01-10"
+ }
+}

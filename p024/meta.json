@@ -1,0 +1,48 @@
+{
+ "cat": "sawari",
+ "slides": [
+  {
+   "kind": "title",
+   "tag": "Makara · Varuna Dev · Maa Ganga",
+   "emoji": "🐊",
+   "h": "Varuna Dev · Maa Ganga ने <b>Crocodile</b> को ही क्यों चुना?",
+   "s": "कथा जानने के लिए स्वाइप करें →",
+   "swipe": true
+  },
+  {
+   "kind": "story",
+   "k": "Makara की कथा",
+   "p": "Makara carries Varuna, lord of the oceans, and Maa Ganga as she flows to earth. It is also the emblem on Kamadeva's flag.",
+   "swipe": true
+  },
+  {
+   "kind": "guard",
+   "emoji": "🐊",
+   "k": "मान्यता है कि...",
+   "p1": "Safe passage overseas and across borders.",
+   "p2": "It keeps money and love flowing.",
+   "mantra": "ॐ वं वरुणाय नमः",
+   "note": "कथाओं और लोक-मान्यताओं पर आधारित",
+   "swipe": true
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "caption": "🐊 Why did Varuna Dev · Maa Ganga choose the Crocodile? | Makara\n\nMakara carries Varuna, lord of the oceans, and Maa Ganga as she flows to earth. It is also the emblem on Kamadeva's flag.\n\n✦ Safe passage overseas and across borders.\n✦ It keeps money and love flowing.\n\n(कथाओं और मान्यताओं पर आधारित)\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n🛕 3D सवारी मूर्ति · ब्लैक या व्हाइट · फ्री डिलीवरी\n✨ मंत्रित सवारी: बेस पर मंत्र “ॐ वं वरुणाय नमः” + आपके नाम-गोत्र से 108 जाप\n\n💬 1 से 10 — ये कथा कितनी पसंद आई? 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #explorepage",
+ "hook": "Varuna Dev · Maa Ganga ने Crocodile को ही क्यों चुना?",
+ "files": [
+  "s1.jpg",
+  "s2.jpg",
+  "s3.jpg",
+  "s4.jpg"
+ ],
+ "slot": {
+  "id": "p024",
+  "when": "2027-01-06T17:30:00+05:30",
+  "type": "post",
+  "idx": 24,
+  "day": 6,
+  "date": "2027-01-06"
+ }
+}

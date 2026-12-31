@@ -1,0 +1,48 @@
+{
+ "cat": "sawari",
+ "slides": [
+  {
+   "kind": "title",
+   "tag": "Gajendra · Lord Vishnu",
+   "emoji": "🐘",
+   "h": "Lord Vishnu ने <b>Elephant king</b> को ही क्यों चुना?",
+   "s": "कथा जानने के लिए स्वाइप करें →",
+   "swipe": true
+  },
+  {
+   "kind": "story",
+   "k": "Gajendra की कथा",
+   "p": "The elephant king Gajendra was caught by a crocodile in a lake. After struggling alone for years he lifted a lotus to Vishnu and cried out; Vishnu came on Garuda and freed him — the Gajendra Moksha.",
+   "swipe": true
+  },
+  {
+   "kind": "guard",
+   "emoji": "🐘",
+   "k": "मान्यता है कि...",
+   "p1": "For when you feel trapped — help comes from where you did not expect.",
+   "p2": "It frees you from long, draining struggles.",
+   "mantra": "ॐ नमो भगवते वासुदेवाय",
+   "note": "कथाओं और लोक-मान्यताओं पर आधारित",
+   "swipe": true
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "caption": "🐘 Why did Lord Vishnu choose the Elephant king? | Gajendra\n\nThe elephant king Gajendra was caught by a crocodile in a lake. After struggling alone for years he lifted a lotus to Vishnu and cried out; Vishnu came on Garuda and freed him — the Gajendra Moksha.\n\n✦ For when you feel trapped — help comes from where you did not expect.\n✦ It frees you from long, draining struggles.\n\n(कथाओं और मान्यताओं पर आधारित)\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n🛕 3D सवारी मूर्ति · ब्लैक या व्हाइट · फ्री डिलीवरी\n✨ मंत्रित सवारी: बेस पर मंत्र “ॐ नमो भगवते वासुदेवाय” + आपके नाम-गोत्र से 108 जाप\n\n💬 1 से 10 — ये कथा कितनी पसंद आई? 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #explorepage",
+ "hook": "Lord Vishnu ने Elephant king को ही क्यों चुना?",
+ "files": [
+  "s1.jpg",
+  "s2.jpg",
+  "s3.jpg",
+  "s4.jpg"
+ ],
+ "slot": {
+  "id": "p014",
+  "when": "2027-01-04T22:15:00+05:30",
+  "type": "post",
+  "idx": 14,
+  "day": 4,
+  "date": "2027-01-04"
+ }
+}

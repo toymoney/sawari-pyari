@@ -1,0 +1,24 @@
+{
+ "cat": "quote",
+ "slides": [
+  {
+   "kind": "quote",
+   "emoji": "🦅",
+   "a": "गरुड़ ने माँ के लिए स्वर्ग जीत लिया,",
+   "b": "प्रेम से बड़ी कोई शक्ति नहीं।"
+  }
+ ],
+ "caption": "गरुड़ ने माँ के लिए स्वर्ग जीत लिया, प्रेम से बड़ी कोई शक्ति नहीं।\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n\n💬 अपनी सवारी कमेंट में लिखिए 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #reelsindia",
+ "hook": "गरुड़ ने माँ के लिए स्वर्ग जीत लिया,",
+ "files": [
+  "s1.jpg"
+ ],
+ "slot": {
+  "id": "p107",
+  "when": "2027-01-14T19:00:00+05:30",
+  "type": "post",
+  "idx": 107,
+  "day": 14,
+  "date": "2027-01-14"
+ }
+}

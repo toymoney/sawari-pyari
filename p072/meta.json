@@ -1,0 +1,48 @@
+{
+ "cat": "sawari",
+ "slides": [
+  {
+   "kind": "title",
+   "tag": "Takshaka · King Parikshit",
+   "emoji": "🐍",
+   "h": "King Parikshit ने <b>Serpent king</b> को ही क्यों चुना?",
+   "s": "कथा जानने के लिए स्वाइप करें →",
+   "swipe": true
+  },
+  {
+   "kind": "story",
+   "k": "Takshaka की कथा",
+   "p": "Cursed to die by Takshaka's bite in seven days, King Parikshit spent them hearing the Bhagavata from Shukadeva — and met his end without fear.",
+   "swipe": true
+  },
+  {
+   "kind": "guard",
+   "emoji": "🐍",
+   "k": "मान्यता है कि...",
+   "p1": "It removes the fear of death and the unknown.",
+   "p2": "It protects against Kaal Sarp and snake doshas.",
+   "mantra": "ॐ तक्षकाय नमः",
+   "note": "कथाओं और लोक-मान्यताओं पर आधारित",
+   "swipe": true
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "caption": "🐍 Why did King Parikshit choose the Serpent king? | Takshaka\n\nCursed to die by Takshaka's bite in seven days, King Parikshit spent them hearing the Bhagavata from Shukadeva — and met his end without fear.\n\n✦ It removes the fear of death and the unknown.\n✦ It protects against Kaal Sarp and snake doshas.\n\n(कथाओं और मान्यताओं पर आधारित)\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n🛕 3D सवारी मूर्ति · ब्लैक या व्हाइट · फ्री डिलीवरी\n✨ मंत्रित सवारी: बेस पर मंत्र “ॐ तक्षकाय नमः” + आपके नाम-गोत्र से 108 जाप\n\n💬 अपनी सवारी कमेंट में लिखिए 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #explorepage",
+ "hook": "King Parikshit ने Serpent king को ही क्यों चुना?",
+ "files": [
+  "s1.jpg",
+  "s2.jpg",
+  "s3.jpg",
+  "s4.jpg"
+ ],
+ "slot": {
+  "id": "p072",
+  "when": "2027-01-11T17:00:00+05:30",
+  "type": "post",
+  "idx": 72,
+  "day": 11,
+  "date": "2027-01-11"
+ }
+}
