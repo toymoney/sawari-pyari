@@ -1,0 +1,48 @@
+{
+ "cat": "sawari",
+ "slides": [
+  {
+   "kind": "title",
+   "tag": "Datta's dogs · Lord Dattatreya",
+   "emoji": "🐕",
+   "h": "Lord Dattatreya ने <b>Four Vedas</b> को ही क्यों चुना?",
+   "s": "कथा जानने के लिए स्वाइप करें →",
+   "swipe": true
+  },
+  {
+   "kind": "story",
+   "k": "Datta's dogs की कथा",
+   "p": "Lord Dattatreya is shown with a cow and four dogs, said to be the four Vedas following the guru. Devotees feed dogs on Datta Jayanti.",
+   "swipe": true
+  },
+  {
+   "kind": "guard",
+   "emoji": "🐕",
+   "k": "मान्यता है कि...",
+   "p1": "It brings the grace of a true guru.",
+   "p2": "It keeps you on the right path in hard times.",
+   "mantra": "ॐ द्रां दत्तात्रेयाय नमः",
+   "note": "कथाओं और लोक-मान्यताओं पर आधारित",
+   "swipe": true
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "caption": "🐕 Why did Lord Dattatreya choose the Four Vedas? | Datta's dogs\n\nLord Dattatreya is shown with a cow and four dogs, said to be the four Vedas following the guru. Devotees feed dogs on Datta Jayanti.\n\n✦ It brings the grace of a true guru.\n✦ It keeps you on the right path in hard times.\n\n(कथाओं और मान्यताओं पर आधारित)\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n🛕 3D सवारी मूर्ति · ब्लैक या व्हाइट · फ्री डिलीवरी\n✨ मंत्रित सवारी: बेस पर मंत्र “ॐ द्रां दत्तात्रेयाय नमः” + आपके नाम-गोत्र से 108 जाप\n\n💬 इस सवारी के बारे में और क्या जानते हैं? कमेंट करें 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #explorepage",
+ "hook": "Lord Dattatreya ने Four Vedas को ही क्यों चुना?",
+ "files": [
+  "s1.jpg",
+  "s2.jpg",
+  "s3.jpg",
+  "s4.jpg"
+ ],
+ "slot": {
+  "id": "p066",
+  "when": "2027-01-11T07:30:00+05:30",
+  "type": "post",
+  "idx": 66,
+  "day": 11,
+  "date": "2027-01-11"
+ }
+}

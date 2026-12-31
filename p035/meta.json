@@ -1,0 +1,24 @@
+{
+ "cat": "quote",
+ "slides": [
+  {
+   "kind": "quote",
+   "emoji": "🦉",
+   "a": "उल्लू अँधेरे में देखता है —",
+   "b": "इसीलिए लक्ष्मी उसी पर आती हैं।"
+  }
+ ],
+ "caption": "उल्लू अँधेरे में देखता है — इसीलिए लक्ष्मी उसी पर आती हैं।\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n\n💬 आपको इनमें से कौन सी कथा पता थी? 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #reelsindia",
+ "hook": "उल्लू अँधेरे में देखता है —",
+ "files": [
+  "s1.jpg"
+ ],
+ "slot": {
+  "id": "p035",
+  "when": "2027-01-08T10:30:00+05:30",
+  "type": "post",
+  "idx": 35,
+  "day": 8,
+  "date": "2027-01-08"
+ }
+}

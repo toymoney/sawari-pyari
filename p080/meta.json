@@ -1,0 +1,24 @@
+{
+ "cat": "quote",
+ "slides": [
+  {
+   "kind": "quote",
+   "emoji": "🦁",
+   "a": "सिंह को डर नहीं लगता,",
+   "b": "क्योंकि माँ उसके ऊपर बैठी हैं।"
+  }
+ ],
+ "caption": "सिंह को डर नहीं लगता, क्योंकि माँ उसके ऊपर बैठी हैं।\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n\n💬 आपको इनमें से कौन सी कथा पता थी? 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #explorepage",
+ "hook": "सिंह को डर नहीं लगता,",
+ "files": [
+  "s1.jpg"
+ ],
+ "slot": {
+  "id": "p080",
+  "when": "2027-01-12T11:00:00+05:30",
+  "type": "post",
+  "idx": 80,
+  "day": 12,
+  "date": "2027-01-12"
+ }
+}

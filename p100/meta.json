@@ -1,0 +1,48 @@
+{
+ "cat": "sawari",
+ "slides": [
+  {
+   "kind": "title",
+   "tag": "Gandaberunda · Lord Vishnu",
+   "emoji": "🦅",
+   "h": "Lord Vishnu ने <b>Two-headed bird</b> को ही क्यों चुना?",
+   "s": "कथा जानने के लिए स्वाइप करें →",
+   "swipe": true
+  },
+  {
+   "kind": "story",
+   "k": "Gandaberunda की कथा",
+   "p": "Gandaberunda, the two-headed bird form of Vishnu, holds elephants in its claws. It was the royal emblem of Mysore and is on Karnataka's state emblem.",
+   "swipe": true
+  },
+  {
+   "kind": "guard",
+   "emoji": "🦅",
+   "k": "मान्यता है कि...",
+   "p1": "Twice the strength to overcome powerful enemies.",
+   "p2": "It brings royal power and authority.",
+   "mantra": "ॐ नमो नारायणाय",
+   "note": "कथाओं और लोक-मान्यताओं पर आधारित",
+   "swipe": true
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "caption": "🦅 Why did Lord Vishnu choose the Two-headed bird? | Gandaberunda\n\nGandaberunda, the two-headed bird form of Vishnu, holds elephants in its claws. It was the royal emblem of Mysore and is on Karnataka's state emblem.\n\n✦ Twice the strength to overcome powerful enemies.\n✦ It brings royal power and authority.\n\n(कथाओं और मान्यताओं पर आधारित)\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n🛕 3D सवारी मूर्ति · ब्लैक या व्हाइट · फ्री डिलीवरी\n✨ मंत्रित सवारी: बेस पर मंत्र “ॐ नमो नारायणाय” + आपके नाम-गोत्र से 108 जाप\n\n💬 आपको इनमें से कौन सी कथा पता थी? 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #explorepage",
+ "hook": "Lord Vishnu ने Two-headed bird को ही क्यों चुना?",
+ "files": [
+  "s1.jpg",
+  "s2.jpg",
+  "s3.jpg",
+  "s4.jpg"
+ ],
+ "slot": {
+  "id": "p100",
+  "when": "2027-01-14T09:15:00+05:30",
+  "type": "post",
+  "idx": 100,
+  "day": 14,
+  "date": "2027-01-14"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "cat": "sawari",
+ "slides": [
+  {
+   "kind": "title",
+   "tag": "Swarna Palli · Varadaraja Perumal, Kanchi",
+   "emoji": "🦎",
+   "h": "Varadaraja Perumal, Kanchi ने <b>Golden lizard</b> को ही क्यों चुना?",
+   "s": "कथा जानने के लिए स्वाइप करें →",
+   "swipe": true
+  },
+  {
+   "kind": "story",
+   "k": "Swarna Palli की कथा",
+   "p": "In the Varadaraja temple of Kanchipuram devotees touch the golden and silver lizards on the ceiling. Legend says two cursed disciples were freed there, and the touch removes the lizard-falling dosha.",
+   "swipe": true
+  },
+  {
+   "kind": "guard",
+   "emoji": "🦎",
+   "k": "मान्यता है कि...",
+   "p1": "It removes small ill omens and doshas.",
+   "p2": "It frees you from old curses and bad luck.",
+   "mantra": "ॐ नमो नारायणाय",
+   "note": "कथाओं और लोक-मान्यताओं पर आधारित",
+   "swipe": true
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "caption": "🦎 Why did Varadaraja Perumal, Kanchi choose the Golden lizard? | Swarna Palli\n\nIn the Varadaraja temple of Kanchipuram devotees touch the golden and silver lizards on the ceiling. Legend says two cursed disciples were freed there, and the touch removes the lizard-falling dosha.\n\n✦ It removes small ill omens and doshas.\n✦ It frees you from old curses and bad luck.\n\n(कथाओं और मान्यताओं पर आधारित)\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n🛕 3D सवारी मूर्ति · ब्लैक या व्हाइट · फ्री डिलीवरी\n✨ मंत्रित सवारी: बेस पर मंत्र “ॐ नमो नारायणाय” + आपके नाम-गोत्र से 108 जाप\n\n💬 अपनी सवारी कमेंट में लिखिए 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #explorepage",
+ "hook": "Varadaraja Perumal, Kanchi ने Golden lizard को ही क्यों चुना?",
+ "files": [
+  "s1.jpg",
+  "s2.jpg",
+  "s3.jpg",
+  "s4.jpg"
+ ],
+ "slot": {
+  "id": "p042",
+  "when": "2027-01-08T20:45:00+05:30",
+  "type": "post",
+  "idx": 42,
+  "day": 8,
+  "date": "2027-01-08"
+ }
+}

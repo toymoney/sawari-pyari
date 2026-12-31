@@ -1,0 +1,48 @@
+{
+ "cat": "sawari",
+ "slides": [
+  {
+   "kind": "title",
+   "tag": "Riksha · Jambavan",
+   "emoji": "🐻",
+   "h": "Jambavan ने <b>Bear</b> को ही क्यों चुना?",
+   "s": "कथा जानने के लिए स्वाइप करें →",
+   "swipe": true
+  },
+  {
+   "kind": "story",
+   "k": "Riksha की कथा",
+   "p": "Jambavan, the wise bear king, reminded Hanuman of his forgotten powers so he could leap to Lanka. He later gave Krishna the Syamantaka jewel and his daughter Jambavati.",
+   "swipe": true
+  },
+  {
+   "kind": "guard",
+   "emoji": "🐻",
+   "k": "मान्यता है कि...",
+   "p1": "It wakes up your hidden strength.",
+   "p2": "Wise elders and guides come to your help.",
+   "mantra": "ॐ जाम्बवते नमः",
+   "note": "कथाओं और लोक-मान्यताओं पर आधारित",
+   "swipe": true
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "caption": "🐻 Why did Jambavan choose the Bear? | Riksha\n\nJambavan, the wise bear king, reminded Hanuman of his forgotten powers so he could leap to Lanka. He later gave Krishna the Syamantaka jewel and his daughter Jambavati.\n\n✦ It wakes up your hidden strength.\n✦ Wise elders and guides come to your help.\n\n(कथाओं और मान्यताओं पर आधारित)\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n🛕 3D सवारी मूर्ति · ब्लैक या व्हाइट · फ्री डिलीवरी\n✨ मंत्रित सवारी: बेस पर मंत्र “ॐ जाम्बवते नमः” + आपके नाम-गोत्र से 108 जाप\n\n💬 1 से 10 — ये कथा कितनी पसंद आई? 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #reelsindia",
+ "hook": "Jambavan ने Bear को ही क्यों चुना?",
+ "files": [
+  "s1.jpg",
+  "s2.jpg",
+  "s3.jpg",
+  "s4.jpg"
+ ],
+ "slot": {
+  "id": "p049",
+  "when": "2027-01-09T14:30:00+05:30",
+  "type": "post",
+  "idx": 49,
+  "day": 9,
+  "date": "2027-01-09"
+ }
+}

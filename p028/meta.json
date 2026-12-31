@@ -1,0 +1,48 @@
+{
+ "cat": "sawari",
+ "slides": [
+  {
+   "kind": "title",
+   "tag": "Matsya · Matsya avatar · Jhulelal",
+   "emoji": "🐟",
+   "h": "Matsya avatar · Jhulelal ने <b>Fish</b> को ही क्यों चुना?",
+   "s": "कथा जानने के लिए स्वाइप करें →",
+   "swipe": true
+  },
+  {
+   "kind": "story",
+   "k": "Matsya की कथा",
+   "p": "Vishnu's first avatar, Matsya, towed Manu's boat through the great flood and saved the Vedas. Sindhi devotees honour Jhulelal, who rides the palla fish.",
+   "swipe": true
+  },
+  {
+   "kind": "guard",
+   "emoji": "🐟",
+   "k": "मान्यता है कि...",
+   "p1": "It carries you safely through floods of trouble.",
+   "p2": "It protects knowledge, savings and family traditions.",
+   "mantra": "ॐ मत्स्याय नमः",
+   "note": "कथाओं और लोक-मान्यताओं पर आधारित",
+   "swipe": true
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "caption": "🐟 Why did Matsya avatar · Jhulelal choose the Fish? | Matsya\n\nVishnu's first avatar, Matsya, towed Manu's boat through the great flood and saved the Vedas. Sindhi devotees honour Jhulelal, who rides the palla fish.\n\n✦ It carries you safely through floods of trouble.\n✦ It protects knowledge, savings and family traditions.\n\n(कथाओं और मान्यताओं पर आधारित)\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n🛕 3D सवारी मूर्ति · ब्लैक या व्हाइट · फ्री डिलीवरी\n✨ मंत्रित सवारी: बेस पर मंत्र “ॐ मत्स्याय नमः” + आपके नाम-गोत्र से 108 जाप\n\n💬 किसे भेजेंगे ये कथा? टैग करें 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #explorepage",
+ "hook": "Matsya avatar · Jhulelal ने Fish को ही क्यों चुना?",
+ "files": [
+  "s1.jpg",
+  "s2.jpg",
+  "s3.jpg",
+  "s4.jpg"
+ ],
+ "slot": {
+  "id": "p028",
+  "when": "2027-01-07T10:45:00+05:30",
+  "type": "post",
+  "idx": 28,
+  "day": 7,
+  "date": "2027-01-07"
+ }
+}

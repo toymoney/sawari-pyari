@@ -1,0 +1,48 @@
+{
+ "cat": "sawari",
+ "slides": [
+  {
+   "kind": "title",
+   "tag": "Marjara · Shashthi Devi",
+   "emoji": "🐈",
+   "h": "Shashthi Devi ने <b>Cat</b> को ही क्यों चुना?",
+   "s": "कथा जानने के लिए स्वाइप करें →",
+   "swipe": true
+  },
+  {
+   "kind": "story",
+   "k": "Marjara की कथा",
+   "p": "In Bengal Maa Shashthi, protector of babies and mothers, rides a cat. Mothers keep her vrat on the sixth day for the long life of their children.",
+   "swipe": true
+  },
+  {
+   "kind": "guard",
+   "emoji": "🐈",
+   "k": "मान्यता है कि...",
+   "p1": "It protects babies, mothers and pregnancy.",
+   "p2": "It keeps children safe from illness.",
+   "mantra": "ॐ षष्ठी देव्यै नमः",
+   "note": "कथाओं और लोक-मान्यताओं पर आधारित",
+   "swipe": true
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "caption": "🐈 Why did Shashthi Devi choose the Cat? | Marjara\n\nIn Bengal Maa Shashthi, protector of babies and mothers, rides a cat. Mothers keep her vrat on the sixth day for the long life of their children.\n\n✦ It protects babies, mothers and pregnancy.\n✦ It keeps children safe from illness.\n\n(कथाओं और मान्यताओं पर आधारित)\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n🛕 3D सवारी मूर्ति · ब्लैक या व्हाइट · फ्री डिलीवरी\n✨ मंत्रित सवारी: बेस पर मंत्र “ॐ षष्ठी देव्यै नमः” + आपके नाम-गोत्र से 108 जाप\n\n💬 आपको इनमें से कौन सी कथा पता थी? 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #reelsindia",
+ "hook": "Shashthi Devi ने Cat को ही क्यों चुना?",
+ "files": [
+  "s1.jpg",
+  "s2.jpg",
+  "s3.jpg",
+  "s4.jpg"
+ ],
+ "slot": {
+  "id": "p045",
+  "when": "2027-01-09T08:45:00+05:30",
+  "type": "post",
+  "idx": 45,
+  "day": 9,
+  "date": "2027-01-09"
+ }
+}

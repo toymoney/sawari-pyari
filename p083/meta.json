@@ -1,0 +1,48 @@
+{
+ "cat": "sawari",
+ "slides": [
+  {
+   "kind": "title",
+   "tag": "Jayanta · Lord Rama",
+   "emoji": "🐦‍⬛",
+   "h": "Lord Rama ने <b>Crow</b> को ही क्यों चुना?",
+   "s": "कथा जानने के लिए स्वाइप करें →",
+   "swipe": true
+  },
+  {
+   "kind": "story",
+   "k": "Jayanta की कथा",
+   "p": "Indra's son Jayanta, as a crow, pecked Sita. Rama's grass arrow chased him through all the worlds, but when he fell at Rama's feet he was forgiven.",
+   "swipe": true
+  },
+  {
+   "kind": "guard",
+   "emoji": "🐦‍⬛",
+   "k": "मान्यता है कि...",
+   "p1": "It brings forgiveness after a mistake.",
+   "p2": "It protects you when you seek mercy.",
+   "mantra": "ॐ श्री रामाय नमः",
+   "note": "कथाओं और लोक-मान्यताओं पर आधारित",
+   "swipe": true
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "caption": "🐦‍⬛ Why did Lord Rama choose the Crow? | Jayanta\n\nIndra's son Jayanta, as a crow, pecked Sita. Rama's grass arrow chased him through all the worlds, but when he fell at Rama's feet he was forgiven.\n\n✦ It brings forgiveness after a mistake.\n✦ It protects you when you seek mercy.\n\n(कथाओं और मान्यताओं पर आधारित)\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n🛕 3D सवारी मूर्ति · ब्लैक या व्हाइट · फ्री डिलीवरी\n✨ मंत्रित सवारी: बेस पर मंत्र “ॐ श्री रामाय नमः” + आपके नाम-गोत्र से 108 जाप\n\n💬 किसे भेजेंगे ये कथा? टैग करें 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #reelsindia",
+ "hook": "Lord Rama ने Crow को ही क्यों चुना?",
+ "files": [
+  "s1.jpg",
+  "s2.jpg",
+  "s3.jpg",
+  "s4.jpg"
+ ],
+ "slot": {
+  "id": "p083",
+  "when": "2027-01-12T16:30:00+05:30",
+  "type": "post",
+  "idx": 83,
+  "day": 12,
+  "date": "2027-01-12"
+ }
+}
