@@ -1,0 +1,47 @@
+{
+ "cat": "sawari",
+ "slides": [
+  {
+   "kind": "title",
+   "tag": "Mushak · Lord Ganesha",
+   "emoji": "🐭",
+   "h": "Lord Ganesha ने <b>Mouse</b> को ही क्यों चुना?",
+   "s": "कथा जानने के लिए स्वाइप करें →",
+   "swipe": true
+  },
+  {
+   "kind": "story",
+   "k": "Mushak की कथा",
+   "p": "The demon Gajamukhasura could not be killed by any weapon, so Ganesha broke off his own tusk and hurled it. The humbled demon became a mouse and Ganesha made him his mount — restless desire, tamed by wisdom.",
+   "swipe": true
+  },
+  {
+   "kind": "guard",
+   "emoji": "🐭",
+   "k": "मान्यता है कि...",
+   "p1": "A mouse slips through any gap — it finds a way where you see only a wall.",
+   "p2": "Kept at the entrance, it stops obstacles, delays and small money leaks from settling in.",
+   "note": "कथाओं और लोक-मान्यताओं पर आधारित",
+   "swipe": true
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "caption": "🐭 Why did Lord Ganesha choose the Mouse? | Mushak\n\nThe demon Gajamukhasura could not be killed by any weapon, so Ganesha broke off his own tusk and hurled it. The humbled demon became a mouse and Ganesha made him his mount — restless desire, tamed by wisdom.\n\n✦ A mouse slips through any gap — it finds a way where you see only a wall.\n✦ Kept at the entrance, it stops obstacles, delays and small money leaks from settling in.\n\n(कथाओं और मान्यताओं पर आधारित)\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n🛕 3D सवारी मूर्ति · ब्लैक या व्हाइट · फ्री डिलीवरी\n\n💬 आपको इनमें से कौन सी कथा पता थी? 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #explorepage",
+ "hook": "Lord Ganesha ने Mouse को ही क्यों चुना?",
+ "files": [
+  "s1.jpg",
+  "s2.jpg",
+  "s3.jpg",
+  "s4.jpg"
+ ],
+ "slot": {
+  "id": "p000",
+  "when": "2027-01-01T09:15:00+05:30",
+  "type": "post",
+  "idx": 0,
+  "day": 1,
+  "date": "2027-01-01"
+ }
+}
