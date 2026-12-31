@@ -1,0 +1,26 @@
+name: ig-connection-test
+on:
+  workflow_dispatch:
+  push:
+    branches: [reels]
+    paths: [".github/workflows/ig-test.yml", "tools/ig_test.py"]
+permissions:
+  contents: write
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check Instagram connection (prints no secrets)
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: python3 tools/ig_test.py > ig_status.json
+      - name: Save result
+        run: |
+          mkdir -p status && mv ig_status.json status/ig_status.json
+          cat status/ig_status.json
+          git config user.name "sawari-bot"
+          git config user.email "bot@sawaripyari.in"
+          git add status/ig_status.json
+          git commit -m "ig connection status" || true
+          git push
