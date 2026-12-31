@@ -1,0 +1,24 @@
+{
+ "cat": "quote",
+ "slides": [
+  {
+   "kind": "quote",
+   "emoji": "🪔",
+   "a": "देवता की सवारी,",
+   "b": "अब हुई तुम्हारी।"
+  }
+ ],
+ "caption": "देवता की सवारी, अब हुई तुम्हारी।\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n\n💬 किसे भेजेंगे ये कथा? टैग करें 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #explorepage",
+ "hook": "देवता की सवारी,",
+ "files": [
+  "s1.jpg"
+ ],
+ "slot": {
+  "id": "p008",
+  "when": "2027-01-03T21:30:00+05:30",
+  "type": "post",
+  "idx": 8,
+  "day": 3,
+  "date": "2027-01-03"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "cat": "sawari",
+ "slides": [
+  {
+   "kind": "title",
+   "tag": "Mayura · Lord Kartikeya",
+   "emoji": "🦚",
+   "h": "Lord Kartikeya ने <b>Peacock</b> को ही क्यों चुना?",
+   "s": "कथा जानने के लिए स्वाइप करें →",
+   "swipe": true
+  },
+  {
+   "kind": "story",
+   "k": "Mayura की कथा",
+   "p": "The demon Surapadman turned into a giant mango tree; Kartikeya split it with his vel. One half became the rooster on his flag, the other the peacock he rides.",
+   "swipe": true
+  },
+  {
+   "kind": "guard",
+   "emoji": "🦚",
+   "k": "मान्यता है कि...",
+   "p1": "The peacock eats snakes — it protects children and home from harm and envy.",
+   "p2": "It brings recognition, so your work is seen.",
+   "note": "कथाओं और लोक-मान्यताओं पर आधारित",
+   "swipe": true
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "caption": "🦚 Why did Lord Kartikeya choose the Peacock? | Mayura\n\nThe demon Surapadman turned into a giant mango tree; Kartikeya split it with his vel. One half became the rooster on his flag, the other the peacock he rides.\n\n✦ The peacock eats snakes — it protects children and home from harm and envy.\n✦ It brings recognition, so your work is seen.\n\n(कथाओं और मान्यताओं पर आधारित)\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n🛕 3D सवारी मूर्ति · ब्लैक या व्हाइट · फ्री डिलीवरी\n\n💬 अपनी सवारी कमेंट में लिखिए 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #reelsindia",
+ "hook": "Lord Kartikeya ने Peacock को ही क्यों चुना?",
+ "files": [
+  "s1.jpg",
+  "s2.jpg",
+  "s3.jpg",
+  "s4.jpg"
+ ],
+ "slot": {
+  "id": "p007",
+  "when": "2027-01-03T16:30:00+05:30",
+  "type": "post",
+  "idx": 7,
+  "day": 3,
+  "date": "2027-01-03"
+ }
+}

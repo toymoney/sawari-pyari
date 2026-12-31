@@ -1,0 +1,47 @@
+{
+ "cat": "sawari",
+ "slides": [
+  {
+   "kind": "title",
+   "tag": "Simha · Maa Durga",
+   "emoji": "🦁",
+   "h": "Maa Durga ने <b>Lion</b> को ही क्यों चुना?",
+   "s": "कथा जानने के लिए स्वाइप करें →",
+   "swipe": true
+  },
+  {
+   "kind": "story",
+   "k": "Simha की कथा",
+   "p": "When no Devta could defeat Mahishasura, their combined light became Durga. Himavan gave her the lion, and riding it she fought nine nights and won on Vijayadashami.",
+   "swipe": true
+  },
+  {
+   "kind": "guard",
+   "emoji": "🦁",
+   "k": "मान्यता है कि...",
+   "p1": "The lion's roar scatters fear — you face rivals, bosses and courts with courage.",
+   "p2": "It protects your authority and your good name.",
+   "note": "कथाओं और लोक-मान्यताओं पर आधारित",
+   "swipe": true
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "caption": "🦁 Why did Maa Durga choose the Lion? | Simha\n\nWhen no Devta could defeat Mahishasura, their combined light became Durga. Himavan gave her the lion, and riding it she fought nine nights and won on Vijayadashami.\n\n✦ The lion's roar scatters fear — you face rivals, bosses and courts with courage.\n✦ It protects your authority and your good name.\n\n(कथाओं और मान्यताओं पर आधारित)\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n🛕 3D सवारी मूर्ति · ब्लैक या व्हाइट · फ्री डिलीवरी\n\n💬 आपको इनमें से कौन सी कथा पता थी? 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #reelsindia",
+ "hook": "Maa Durga ने Lion को ही क्यों चुना?",
+ "files": [
+  "s1.jpg",
+  "s2.jpg",
+  "s3.jpg",
+  "s4.jpg"
+ ],
+ "slot": {
+  "id": "p005",
+  "when": "2027-01-02T22:00:00+05:30",
+  "type": "post",
+  "idx": 5,
+  "day": 2,
+  "date": "2027-01-02"
+ }
+}

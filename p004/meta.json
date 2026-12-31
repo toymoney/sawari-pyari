@@ -1,0 +1,47 @@
+{
+ "cat": "sawari",
+ "slides": [
+  {
+   "kind": "title",
+   "tag": "Ananta Shesha · Lord Vishnu",
+   "emoji": "🐍",
+   "h": "Lord Vishnu ने <b>Cosmic serpent</b> को ही क्यों चुना?",
+   "s": "कथा जानने के लिए स्वाइप करें →",
+   "swipe": true
+  },
+  {
+   "kind": "story",
+   "k": "Ananta Shesha की कथा",
+   "p": "Vishnu rests on the thousand-hooded Shesha in the ocean of milk, and Shesha holds all the worlds on his hoods. He came to earth as Lakshmana to serve Rama and as Balarama beside Krishna.",
+   "swipe": true
+  },
+  {
+   "kind": "guard",
+   "emoji": "🐍",
+   "k": "मान्यता है कि...",
+   "p1": "Shesha holds the world steady — he steadies your life when everything shakes.",
+   "p2": "He gives deep rest and protects your sleep.",
+   "note": "कथाओं और लोक-मान्यताओं पर आधारित",
+   "swipe": true
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "caption": "🐍 Why did Lord Vishnu choose the Cosmic serpent? | Ananta Shesha\n\nVishnu rests on the thousand-hooded Shesha in the ocean of milk, and Shesha holds all the worlds on his hoods. He came to earth as Lakshmana to serve Rama and as Balarama beside Krishna.\n\n✦ Shesha holds the world steady — he steadies your life when everything shakes.\n✦ He gives deep rest and protects your sleep.\n\n(कथाओं और मान्यताओं पर आधारित)\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n🛕 3D सवारी मूर्ति · ब्लैक या व्हाइट · फ्री डिलीवरी\n\n💬 1 से 10 — ये कथा कितनी पसंद आई? 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #explorepage",
+ "hook": "Lord Vishnu ने Cosmic serpent को ही क्यों चुना?",
+ "files": [
+  "s1.jpg",
+  "s2.jpg",
+  "s3.jpg",
+  "s4.jpg"
+ ],
+ "slot": {
+  "id": "p004",
+  "when": "2027-01-02T17:00:00+05:30",
+  "type": "post",
+  "idx": 4,
+  "day": 2,
+  "date": "2027-01-02"
+ }
+}

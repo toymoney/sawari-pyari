@@ -1,0 +1,47 @@
+{
+ "cat": "sawari",
+ "slides": [
+  {
+   "kind": "title",
+   "tag": "Vasuki · Lord Shiva · Rahu",
+   "emoji": "🐍",
+   "h": "Lord Shiva · Rahu ने <b>Serpent king</b> को ही क्यों चुना?",
+   "s": "कथा जानने के लिए स्वाइप करें →",
+   "swipe": true
+  },
+  {
+   "kind": "story",
+   "k": "Vasuki की कथा",
+   "p": "At the churning of the ocean, the serpent king Vasuki became the rope. When the Halahala poison rose, Shiva drank it and Vasuki coiled around his neck to guard him.",
+   "swipe": true
+  },
+  {
+   "kind": "guard",
+   "emoji": "🐍",
+   "k": "मान्यता है कि...",
+   "p1": "It turns poison into power — a shield against hidden enemies and sudden shocks.",
+   "p2": "It calms Rahu's fear, confusion and obsession.",
+   "note": "कथाओं और लोक-मान्यताओं पर आधारित",
+   "swipe": true
+  },
+  {
+   "kind": "cta"
+  }
+ ],
+ "caption": "🐍 Why did Lord Shiva · Rahu choose the Serpent king? | Vasuki\n\nAt the churning of the ocean, the serpent king Vasuki became the rope. When the Halahala poison rose, Shiva drank it and Vasuki coiled around his neck to guard him.\n\n✦ It turns poison into power — a shield against hidden enemies and sudden shocks.\n✦ It calms Rahu's fear, confusion and obsession.\n\n(कथाओं और मान्यताओं पर आधारित)\n\n🔮 अपनी सवारी फ्री में जानिए — sawaripyari.in (लिंक बायो में)\n🛕 3D सवारी मूर्ति · ब्लैक या व्हाइट · फ्री डिलीवरी\n\n💬 किसे भेजेंगे ये कथा? टैग करें 👇\n.\n#sawaripyari #vahana #sanatandharma #hindumythology #jyotish #bhakti #hindu #reelsindia",
+ "hook": "Lord Shiva · Rahu ने Serpent king को ही क्यों चुना?",
+ "files": [
+  "s1.jpg",
+  "s2.jpg",
+  "s3.jpg",
+  "s4.jpg"
+ ],
+ "slot": {
+  "id": "p003",
+  "when": "2027-01-02T09:30:00+05:30",
+  "type": "post",
+  "idx": 3,
+  "day": 2,
+  "date": "2027-01-02"
+ }
+}
