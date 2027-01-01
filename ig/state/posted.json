@@ -25,5 +25,8 @@
   "type": "post",
   "cat": "sawari",
   "hook": "Maa Lakshmi ने Owl को ही क्यों चुना?"
+ },
+ "_fails": {
+  "r001": 1
  }
 }
