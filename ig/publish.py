@@ -87,6 +87,13 @@ def do_publish():
             kind = "🎬 Reel" if s["type"] == "reel" else "🖼 Post"
             notify.tg(f"{kind} posted on @sawaripyari ({s['when'][11:16]} IST)\n{meta.get('hook','')[:80]}\n{pl}")
         except Exception as e:
+            if "access blocked" in str(e).lower() or "code 190" in str(e) or "code 200/5258005" in str(e):
+                # account-level block: don't burn the item, hold everything and alert once an hour
+                if state.get("_blocked_alert", "")[:13] != now.isoformat()[:13]:
+                    state["_blocked_alert"] = now.isoformat()
+                    notify.tg(f"⏸ Instagram posting paused: Meta is blocking the app ({str(e)[:120]}). Nothing is lost — items post once access is back.")
+                json.dump(state, open(STATE_P, "w"), indent=1, ensure_ascii=False)
+                return
             n = state.get("_fails", {}).get(s["id"], 0) + 1
             state.setdefault("_fails", {})[s["id"]] = n
             notify.tg(f"❌ {s['id']} failed (try {n}): {str(e)[:300]}")

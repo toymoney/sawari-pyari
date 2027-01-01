@@ -26,12 +26,5 @@
   "cat": "sawari",
   "hook": "Maa Lakshmi ने Owl को ही क्यों चुना?"
  },
- "_fails": {
-  "r001": 3
- },
- "r001": {
-  "skipped": "failed",
-  "error": "API access blocked. (code 200/5258005)",
-  "slot": "2027-01-01T20:15:00+05:30"
- }
+ "_fails": {}
 }
