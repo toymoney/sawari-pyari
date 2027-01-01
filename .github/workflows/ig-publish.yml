@@ -1,0 +1,36 @@
+name: ig-publish
+on:
+  schedule:
+    - cron: "*/20 * * * *"   # publish anything due
+    - cron: "41 16 * * *"    # 22:11 IST insights report
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/ig-publish.yml"]
+concurrency: { group: ig-state, cancel-in-progress: false }
+permissions: { contents: write }
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: reels, fetch-depth: 1 }
+      - name: Media
+        id: m
+        run: |
+          if git ls-remote --exit-code --heads origin media; then
+            git fetch -q --depth=1 origin media && git worktree add -q media_wt origin/media
+            echo "sha=$(git rev-parse origin/media)" >> $GITHUB_OUTPUT
+          else mkdir media_wt; echo "sha=none" >> $GITHUB_OUTPUT; fi
+      - name: Publish / report
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: |
+          if [ "${{ github.event.schedule }}" = "41 16 * * *" ]; then python ig/publish.py media_wt ${{ steps.m.outputs.sha }} --insights
+          else python ig/publish.py media_wt ${{ steps.m.outputs.sha }}; fi
+      - name: Save state
+        run: |
+          git config user.name "sawari-bot"; git config user.email "sawari-bot@users.noreply.github.com"
+          git add ig/state && (git commit -qm "ig state" && git pull -q --rebase origin reels && git push -q origin HEAD:reels) || echo "no change"
