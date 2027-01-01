@@ -141,3 +141,8 @@ if "--insights" in sys.argv:
     do_insights()
 else:
     do_publish()
+    # daily report once, after 22:10 IST
+    if "--auto" in sys.argv and (now.hour, now.minute) >= (22, 10) and state.get("_ins_day") != now.date().isoformat():
+        state["_ins_day"] = now.date().isoformat()
+        json.dump(state, open(STATE_P, "w"), indent=1, ensure_ascii=False)
+        do_insights()
