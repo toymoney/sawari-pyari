@@ -1,6 +1,6 @@
 {
   "start": "2027-01-01",
-  "live": false,
+  "live": true,
   "ig_id": "17841457966827636",
   "chat_id": "905622039",
   "repo": "toymoney/sawari-pyari",
