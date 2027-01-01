@@ -1,13 +1,7 @@
 name: ig-publish
 on:
-  schedule:
-    - cron: "*/20 * * * *"   # publish anything due
-    - cron: "41 16 * * *"    # 22:11 IST insights report
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: [".github/workflows/ig-publish.yml"]
-concurrency: { group: ig-state, cancel-in-progress: false }
+concurrency: { group: ig-loop, cancel-in-progress: false }
 permissions: { contents: write }
 jobs:
   publish:

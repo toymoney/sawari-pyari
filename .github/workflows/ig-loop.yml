@@ -1,0 +1,38 @@
+name: ig-loop
+# Posts on time without relying on GitHub's cron: each run stays up ~5h40m checking every 2 minutes,
+# then starts the next run itself. The hourly cron is only a backup in case the chain ever breaks.
+# To stop: GitHub -> Actions -> ig-loop -> Disable workflow.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/ig-loop.yml"]
+  schedule:
+    - cron: "7 * * * *"
+concurrency: { group: ig-loop, cancel-in-progress: false }
+permissions: { contents: write, actions: write }
+jobs:
+  loop:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: reels, fetch-depth: 1 }
+      - name: Post due items every 2 minutes
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: |
+          git config user.name "sawari-bot"; git config user.email "sawari-bot@users.noreply.github.com"
+          END=$(( $(date +%s) + 20400 ))
+          while [ $(date +%s) -lt $END ]; do
+            git pull -q --rebase origin reels || true
+            git fetch -q --depth=1 origin media && rm -rf media_wt && git worktree prune && git worktree add -q media_wt origin/media
+            python ig/publish.py media_wt $(git rev-parse origin/media) --auto || echo "publish error"
+            git add ig/state && git commit -qm "ig state" && (git pull -q --rebase origin reels && git push -q origin HEAD:reels) || true
+            sleep 120
+          done
+      - name: Start the next run
+        if: always()
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh workflow run ig-loop.yml --ref main -R ${{ github.repository }}
