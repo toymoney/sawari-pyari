@@ -4,7 +4,7 @@ State: ig/state/posted.json (committed by the workflow).
 """
 import datetime as dt, json, os, sys, time, urllib.parse, urllib.request, urllib.error, collections
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
-import plan, notify
+import plan, notify, growth
 
 G = "https://graph.facebook.com/v21.0/"
 CFG = plan.CFG
@@ -80,10 +80,12 @@ def do_publish():
         if not os.path.exists(mp):
             notify.tg(f"⚠️ {s['id']} due at {s['when'][11:16]} but not rendered yet — will retry next run."); continue
         meta = json.load(open(mp))
+        meta["caption"] = growth.tune_caption(meta["caption"], state)
         try:
             mid, pl = publish(s["id"], meta)
             state[s["id"]] = {"media_id": mid, "permalink": pl, "posted": now.isoformat(), "slot": s["when"],
-                              "type": s["type"], "cat": meta.get("cat"), "hook": meta.get("hook", "")[:80]}
+                              "type": s["type"], "cat": meta.get("cat"), "hook": meta.get("hook", "")[:80],
+                              "f": growth.features(meta, now.isoformat())}
             kind = "🎬 Reel" if s["type"] == "reel" else "🖼 Post"
             notify.tg(f"{kind} posted on @sawaripyari ({s['when'][11:16]} IST)\n{meta.get('hook','')[:80]}\n{pl}")
         except Exception as e:
@@ -144,12 +146,23 @@ def do_insights():
         json.dump(state, open(STATE_P, "w"), indent=1, ensure_ascii=False)
 
 
+def save():
+    json.dump(state, open(STATE_P, "w"), indent=1, ensure_ascii=False)
+
+
 if "--insights" in sys.argv:
     do_insights()
+elif "--growth-report" in sys.argv:  # manual test: send today's growth report now
+    growth.daily(api, state, CFG, now, plan, notify); save()
+elif "--weekly" in sys.argv:
+    growth.weekly(api, state, CFG, now, notify); save()
 else:
     do_publish()
-    # daily report once, after 22:10 IST
-    if "--auto" in sys.argv and (now.hour, now.minute) >= (22, 10) and state.get("_ins_day") != now.date().isoformat():
-        state["_ins_day"] = now.date().isoformat()
-        json.dump(state, open(STATE_P, "w"), indent=1, ensure_ascii=False)
-        do_insights()
+    if "--auto" in sys.argv:
+        # growth tracker: checkpoints every run; daily report after 22:10 IST; weekly review Sunday 22:25
+        try:
+            growth.run(api, state, CFG, now, MEDIA, plan, notify, save)
+        except Exception as e:  # never let tracking break posting; alert once a day
+            if state.get("_grow_err") != now.date().isoformat():
+                state["_grow_err"] = now.date().isoformat(); save()
+                notify.tg(f"⚠️ Growth tracker error (posting is unaffected): {str(e)[:200]}")
