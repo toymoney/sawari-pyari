@@ -1253,7 +1253,11 @@ if(!nm){m.textContent='कृपया अपना नाम लिखें।
 if(!/^[6-9]\d{9}$/.test(ph)){m.textContent='कृपया सही 10 अंकों का मोबाइल नंबर लिखें।';return}
 if(!$('lok').checked){m.textContent='कृपया सहमति वाले बॉक्स पर टिक करें।';return}
 e.target.disabled=true;m.textContent='भेज रहे हैं…';
-fetch('/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(Object.assign({name:nm,phone:ph,ig,consent:true,vid:VID,src:SRC},window.__lr||{}))})
+const ld=Object.assign({name:nm,phone:ph,ig,consent:true,vid:VID,src:SRC},window.__lr||{});
+if(sel){ld.mm=sel.rec;ld.col=sel.col;ld.price=price(sel.rec);ld.emoji=V[sel.k].e}
+const fd=new FormData();fd.append('data',JSON.stringify(ld));
+try{if(sel)fd.append('report',jpegPdf(drawReport()),'report.pdf')}catch(_){}
+fetch('/api/lead',{method:'POST',body:fd})
 .then(r=>r.json()).then(r=>{if(r.ok){m.style.color='#2f8f4e';m.textContent='🙏 धन्यवाद! हम जल्द ही WhatsApp पर आपकी रिपोर्ट भेजेंगे।';e.target.textContent='भेज दिया ✓'}else{m.textContent=r.error||'अभी नहीं भेज पाए — कृपया दोबारा कोशिश करें।';e.target.disabled=false}})
 .catch(()=>{m.textContent='अभी नहीं भेज पाए — कृपया दोबारा कोशिश करें।';e.target.disabled=false});
 }
