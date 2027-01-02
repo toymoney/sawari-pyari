@@ -52,6 +52,7 @@ svg.sc *{transform-box:view-box}
 @keyframes scurryx{0%,100%{transform:translateX(0)}45%{transform:translateX(-60px)}50%{transform:translateX(-60px) scaleX(-1)}95%{transform:translateX(0) scaleX(-1)}}
 .reveal{opacity:0}.reveal.in{animation:rise .8s ease forwards}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1}}
+.lead{margin:18px 0;padding:16px;border:2px dashed var(--gold,#f2a51a);border-radius:16px;background:rgba(242,165,26,.07)}.lead .lrow{display:grid;grid-template-columns:1fr;gap:8px;margin:10px 0}@media(min-width:620px){.lead .lrow{grid-template-columns:1fr 1fr 1fr}}.lead input[type=text],.lead input:not([type]){padding:10px 12px;border:1px solid var(--line,#ddd);border-radius:10px;font:inherit}.lead .lc{display:flex;gap:8px;align-items:flex-start;margin:6px 0 10px;font-size:.92em}.lead .lc input{width:20px;height:20px;accent-color:#d8401f;flex:none}
 .mtbox{display:flex;gap:14px;align-items:flex-start;margin-top:16px;padding:14px 16px;border:2px solid var(--gold,#f2a51a);border-radius:16px;background:rgba(242,165,26,.10);cursor:pointer;line-height:1.45}.mtbox input{width:24px;height:24px;margin-top:3px;accent-color:#d8401f;flex:none}.mtbox em{font-style:normal;color:#d8401f;font-weight:700}
 </style>
 </head>
@@ -959,6 +960,11 @@ document.querySelectorAll('.ch .no').forEach((e,i)=>{e.textContent='Chapter '+(i
 $('issue').innerHTML=Object.entries(I).map(([g,o])=>`<optgroup label="${g}">`+Object.entries(o).map(([k,v])=>`<option value="${k}">${v[0]}</option>`).join('')+'</optgroup>').join('');
 $('sev').oninput=()=>{$('sevv').textContent=$('sev').value};
 let place=null,hits=[],hi=-1,gT=0,gQ='';
+const TRK=window.SAWARI_API?'/api/ev':'';
+const VID=(()=>{try{let v=localStorage.getItem('spv');if(!v){v=Math.random().toString(36).slice(2,12);localStorage.setItem('spv',v)}return v}catch(_){return 'x'+Math.random().toString(36).slice(2,10)}})();
+const SRC=(()=>{try{const u=new URLSearchParams(location.search),s=(u.get('src')||u.get('utm_source')||'').toLowerCase().slice(0,20);if(s){sessionStorage.setItem('sps',s);return s}const o=sessionStorage.getItem('sps');if(o)return o;const r=document.referrer||'';return /instagram/.test(r)?'instagram':/facebook|fb\./.test(r)?'facebook':/google/.test(r)?'google':/whatsapp|wa\.me/.test(r)?'whatsapp':''}catch(_){return ''}})();
+function track(t,x){if(!TRK)return;try{fetch(TRK,{method:'POST',keepalive:true,headers:{'Content-Type':'application/json'},body:JSON.stringify(Object.assign({t,vid:VID,src:SRC},x||{}))})}catch(_){}}
+track('view');
 const q=$('cityq'),sug=$('sug'),GEO=window.SAWARI_API?'/api/geo':'';
 function stateCentre(st){const l=CITY.filter(c=>c.s===st);return{lat:l.reduce((a,c)=>a+c.lat,0)/l.length,lon:l.reduce((a,c)=>a+c.lon,0)/l.length}}
 function renderSug(typed){
@@ -1062,9 +1068,11 @@ $('res').innerHTML=`<div class="rc"><div class="rtop"><div class="aura"><span cl
 <div class="meter"><i id="mtr"></i></div>
 <div class="hint">Pain ${sev}/10 · impact wanted ${['gentle','strong','maximum'][imp/1.5]}${R.affWhy.length?' · chart stress: '+R.affWhy.join(', '):''}</div>
 <div class="shakti"><div class="sbox"><div class="hint">Recommended size</div><div class="v">${mm} mm</div><div>${TN[ti]} · ${ang(mm)}</div></div><div class="sbox"><div class="hint">Recommended colour</div><div class="v">${col}</div><div>${col==='Black'?'absorbs and shields — for protection':'attracts peace and blessings'}</div></div></div>
+${TRK?`<div class="lead" id="leadbox"><b>📲 अपनी पूरी रिपोर्ट WhatsApp पर पाएं — फ्री</b><div class="hint">We'll send your Sawari report and its mantra on WhatsApp.</div><div class="lrow"><input id="lnm" placeholder="नाम" value="${esc(nm)}" autocomplete="name"><input id="lph" inputmode="numeric" maxlength="10" placeholder="मोबाइल नंबर (10 अंक)" autocomplete="tel-national"><input id="lig" placeholder="Instagram @ (optional)"></div><label class="lc"><input type="checkbox" id="lok"> मैं सहमत हूँ कि सवारी प्यारी मुझसे WhatsApp पर संपर्क कर सकती है।</label><button class="btn" id="lgo" type="button">रिपोर्ट भेजें</button><div id="lmsg" class="hint"></div></div>`:''}
 <div class="cta"><span><b>${v.n} idols are hard to find in the market.</b><br>We 3D print yours at ${mm} mm in ${col.toLowerCase()} — ₹${PRICES[ti][1]}, free shipping. Add ✨ <b>mantrit</b> (+₹151): its mantra on the base + 108 jaap in your name.</span><a class="btn" href="#order">Get my Sawari</a></div>
 </div></div>`;
 requestAnimationFrame(()=>requestAnimationFrame(()=>{const m=$('mtr');if(m)m.style.width=Math.round(score*10)+'%'}));
+window.__lr={issue:iss[0],sawari:`${v.n} — ${v.en}`,mantra:v.m};track('reading',{issue:iss[0],sawari:`${v.n} — ${v.en}`});
 drawOrder();
 $('res').scrollIntoView({behavior:'smooth',block:'start'});
 },2400);
@@ -1204,7 +1212,7 @@ try{const v=V[sel.k],fd=new FormData();
 fd.append('data',JSON.stringify({id:oid,code:code(sel.k),sawari:`${v.n} — ${v.en}`,deity:v.d,emoji:v.e,size:sel.mm,colour:sel.col,qty,amount:tot(),mantrit:sel.mt?{mantra:V[sel.k].m,name:sel.snm||addr.an||'',gotra:sel.gotra||''}:null,utr:$('putr').value.trim(),name:addr.an,phone:(addr.ap||'').replace(/\D/g,'').slice(-10),address:addrText(),reading:lastR?`${lastR.nm||'-'} · ${lastR.born} · ${lastR.place} · ${NAK[lastR.nk]} · ${lastR.iss[0]}`:''}));
 fd.append('card',await toBlob(drawCard()),'card.png');fd.append('report',jpegPdf(drawReport()),'report.pdf');fd.append('shot',shot,'payment.jpg');
 const r=await fetch(API,{method:'POST',body:fd}).then(x=>x.json()).catch(()=>({ok:false}));
-if(r.ok){$('pmsg').style.color='#2f8f4e';$('pmsg').textContent=`🙏 Order ${oid} received! We'll confirm on WhatsApp soon.`;btn.textContent='Order placed ✓'}
+if(r.ok){track('order',{issue:(window.__lr||{}).issue,sawari:(window.__lr||{}).sawari});$('pmsg').style.color='#2f8f4e';$('pmsg').textContent=`🙏 Order ${oid} received! We'll confirm on WhatsApp soon.`;btn.textContent='Order placed ✓'}
 else{$('pmsg').style.color='var(--ver)';$('pmsg').textContent=r.error||'Could not send right now — please use the WhatsApp button below.';btn.disabled=false;btn.textContent='Try again'}
 }catch(_){$('pmsg').textContent='Could not send right now — please use the WhatsApp button below.';btn.disabled=false;btn.textContent='Try again'}
 }
@@ -1237,6 +1245,21 @@ const onScroll=()=>{const b=tl.getBoundingClientRect(),p=Math.max(0,Math.min(1,(
 addEventListener('scroll',onScroll,{passive:true});onScroll();
 window.__reading=reading;window.__city=CITY;
 }
+
+document.addEventListener('click',e=>{
+const a=e.target.closest('a[href="#order"]');if(a)track('order_open',window.__lr?{issue:__lr.issue,sawari:__lr.sawari}:{});
+const w=e.target.closest('#wa');if(w&&w.getAttribute('aria-disabled')!=='true')track('wa_click',window.__lr?{issue:__lr.issue,sawari:__lr.sawari}:{});
+if(e.target.id==='lgo'){
+const nm=$('lnm').value.trim(),ph=$('lph').value.replace(/\D/g,'').slice(-10),ig=$('lig').value.trim().replace(/^@/,'').slice(0,30),m=$('lmsg');
+if(!nm){m.textContent='कृपया अपना नाम लिखें।';return}
+if(!/^[6-9]\d{9}$/.test(ph)){m.textContent='कृपया सही 10 अंकों का मोबाइल नंबर लिखें।';return}
+if(!$('lok').checked){m.textContent='कृपया सहमति वाले बॉक्स पर टिक करें।';return}
+e.target.disabled=true;m.textContent='भेज रहे हैं…';
+fetch('/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(Object.assign({name:nm,phone:ph,ig,consent:true,vid:VID,src:SRC},window.__lr||{}))})
+.then(r=>r.json()).then(r=>{if(r.ok){m.style.color='#2f8f4e';m.textContent='🙏 धन्यवाद! हम जल्द ही WhatsApp पर आपकी रिपोर्ट भेजेंगे।';e.target.textContent='भेज दिया ✓'}else{m.textContent=r.error||'अभी नहीं भेज पाए — कृपया दोबारा कोशिश करें।';e.target.disabled=false}})
+.catch(()=>{m.textContent='अभी नहीं भेज पाए — कृपया दोबारा कोशिश करें।';e.target.disabled=false});
+}
+});
 
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('#frm input,#frm textarea,#frm select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
