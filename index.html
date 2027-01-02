@@ -1244,8 +1244,6 @@ const tl=$('tl');
 const onScroll=()=>{const b=tl.getBoundingClientRect(),p=Math.max(0,Math.min(1,(innerHeight*.6-b.top)/b.height));tl.style.setProperty('--p',p.toFixed(3))};
 addEventListener('scroll',onScroll,{passive:true});onScroll();
 window.__reading=reading;window.__city=CITY;
-}
-
 document.addEventListener('click',e=>{
 const a=e.target.closest('a[href="#order"]');if(a)track('order_open',window.__lr?{issue:__lr.issue,sawari:__lr.sawari}:{});
 const w=e.target.closest('#wa');if(w&&w.getAttribute('aria-disabled')!=='true')track('wa_click',window.__lr?{issue:__lr.issue,sawari:__lr.sawari}:{});
@@ -1260,6 +1258,8 @@ fetch('/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},bod
 .catch(()=>{m.textContent='अभी नहीं भेज पाए — कृपया दोबारा कोशिश करें।';e.target.disabled=false});
 }
 });
+}
+
 
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('#frm input,#frm textarea,#frm select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
