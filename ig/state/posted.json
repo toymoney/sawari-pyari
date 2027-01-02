@@ -498,6 +498,31 @@
     "#explorepage"
    ]
   },
-  "ck": {}
+  "ck": {
+   "h3": {
+    "reach": 1,
+    "views": 6,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "profile_visits": 0,
+    "follows": 0,
+    "age_h": 3.0
+   }
+  },
+  "ins": {
+   "reach": 1,
+   "views": 6,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "profile_visits": 0,
+   "follows": 0,
+   "age_h": 3.0
+  }
  }
 }
