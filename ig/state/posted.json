@@ -566,5 +566,38 @@
    ]
   },
   "ck": {}
+ },
+ "p005": {
+  "media_id": "18008656284041104",
+  "permalink": "https://www.instagram.com/p/Dhsz4szGwGY/",
+  "posted": "2027-01-02T22:00:23.470873+05:30",
+  "slot": "2027-01-02T22:00:00+05:30",
+  "type": "post",
+  "cat": "sawari",
+  "hook": "Maa Durga ने Lion को ही क्यों चुना?",
+  "f": {
+   "type": "post",
+   "topic": "sawari",
+   "kind": "story carousel",
+   "sawari": "-",
+   "hour": 22,
+   "weekday": "Sat",
+   "daypart": "night 19-24",
+   "hook_style": "question",
+   "cover": "",
+   "cta": "-",
+   "length": "4 slides",
+   "tags": [
+    "#sawaripyari",
+    "#vahana",
+    "#sanatandharma",
+    "#hindumythology",
+    "#jyotish",
+    "#bhakti",
+    "#hindu",
+    "#reelsindia"
+   ]
+  },
+  "ck": {}
  }
 }
