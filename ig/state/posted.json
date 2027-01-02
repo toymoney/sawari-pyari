@@ -7,7 +7,68 @@
   "type": "post",
   "cat": "sawari",
   "hook": "Lord Ganesha ने Mouse को ही क्यों चुना?",
-  "ins_err": "API access blocked. (code 200/5258005)"
+  "ins_err": "API access blocked. (code 200/5258005)",
+  "f": {
+   "type": "post",
+   "topic": "sawari",
+   "kind": "story carousel",
+   "sawari": "-",
+   "hour": 9,
+   "weekday": "Fri",
+   "daypart": "morning 6-11",
+   "hook_style": "question",
+   "cover": "",
+   "cta": "-",
+   "length": "4 slides",
+   "tags": [
+    "#sawaripyari",
+    "#vahana",
+    "#sanatandharma",
+    "#hindumythology",
+    "#jyotish",
+    "#bhakti",
+    "#hindu",
+    "#explorepage"
+   ]
+  },
+  "ck": {
+   "h3": {
+    "reach": 2,
+    "views": 6,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1,
+    "profile_visits": 1,
+    "follows": 0,
+    "age_h": 32.5
+   },
+   "d1": {
+    "reach": 2,
+    "views": 6,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1,
+    "profile_visits": 1,
+    "follows": 0,
+    "age_h": 32.5
+   }
+  },
+  "ins": {
+   "reach": 2,
+   "views": 6,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 1,
+   "profile_visits": 1,
+   "follows": 0,
+   "age_h": 32.5
+  }
  },
  "r000": {
   "media_id": "18188169640427546",
@@ -17,7 +78,75 @@
   "type": "reel",
   "cat": "marriage",
   "hook": "शादी को सात साल... और हर रात एक ही झगड़ा।",
-  "ins_err": "API access blocked. (code 200/5258005)"
+  "ins_err": "API access blocked. (code 200/5258005)",
+  "f": {
+   "type": "reel",
+   "topic": "marriage",
+   "kind": "reel",
+   "sawari": "pigeon",
+   "hour": 15,
+   "weekday": "Fri",
+   "daypart": "evening 15-19",
+   "hook_style": "cliffhanger",
+   "cover": "हर रात एक ही झगड़ा",
+   "cta": "mantrit ending",
+   "length": "25-30s",
+   "tags": [
+    "#sawaripyari",
+    "#vahana",
+    "#sanatandharma",
+    "#hindumythology",
+    "#jyotish",
+    "#bhakti",
+    "#shaadi",
+    "#marriage",
+    "#kundli",
+    "#manglikdosh",
+    "#rishte",
+    "#vivah",
+    "#shivparvati",
+    "#hindu",
+    "#explorepage"
+   ]
+  },
+  "ck": {
+   "h3": {
+    "reach": 76,
+    "views": 83,
+    "likes": 4,
+    "comments": 0,
+    "shares": 1,
+    "saved": 0,
+    "total_interactions": 5,
+    "ig_reels_avg_watch_time": 6311,
+    "ig_reels_video_view_total_time": 492275,
+    "age_h": 26.2
+   },
+   "d1": {
+    "reach": 76,
+    "views": 83,
+    "likes": 4,
+    "comments": 0,
+    "shares": 1,
+    "saved": 0,
+    "total_interactions": 5,
+    "ig_reels_avg_watch_time": 6311,
+    "ig_reels_video_view_total_time": 492275,
+    "age_h": 26.2
+   }
+  },
+  "ins": {
+   "reach": 76,
+   "views": 83,
+   "likes": 4,
+   "comments": 0,
+   "shares": 1,
+   "saved": 0,
+   "total_interactions": 5,
+   "ig_reels_avg_watch_time": 6311,
+   "ig_reels_video_view_total_time": 492275,
+   "age_h": 26.2
+  }
  },
  "p001": {
   "media_id": "18126359635996014",
@@ -27,7 +156,68 @@
   "type": "post",
   "cat": "sawari",
   "hook": "Maa Lakshmi ने Owl को ही क्यों चुना?",
-  "ins_err": "API access blocked. (code 200/5258005)"
+  "ins_err": "API access blocked. (code 200/5258005)",
+  "f": {
+   "type": "post",
+   "topic": "sawari",
+   "kind": "story carousel",
+   "sawari": "-",
+   "hour": 16,
+   "weekday": "Fri",
+   "daypart": "evening 15-19",
+   "hook_style": "question",
+   "cover": "",
+   "cta": "-",
+   "length": "4 slides",
+   "tags": [
+    "#sawaripyari",
+    "#vahana",
+    "#sanatandharma",
+    "#hindumythology",
+    "#jyotish",
+    "#bhakti",
+    "#hindu",
+    "#reelsindia"
+   ]
+  },
+  "ck": {
+   "h3": {
+    "reach": 1,
+    "views": 2,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1,
+    "profile_visits": 1,
+    "follows": 0,
+    "age_h": 25.0
+   },
+   "d1": {
+    "reach": 1,
+    "views": 2,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1,
+    "profile_visits": 1,
+    "follows": 0,
+    "age_h": 25.0
+   }
+  },
+  "ins": {
+   "reach": 1,
+   "views": 2,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 1,
+   "profile_visits": 1,
+   "follows": 0,
+   "age_h": 25.0
+  }
  },
  "_fails": {},
  "_ins_day": "2027-01-01",
@@ -38,7 +228,63 @@
   "slot": "2027-01-01T20:15:00+05:30",
   "type": "reel",
   "cat": "money",
-  "hook": "सैलरी आती थी एक तारीख़ को... और दस तारीख़ तक ख़त्म।"
+  "hook": "सैलरी आती थी एक तारीख़ को... और दस तारीख़ तक ख़त्म।",
+  "f": {
+   "type": "reel",
+   "topic": "money",
+   "kind": "reel",
+   "sawari": "owl",
+   "hour": 22,
+   "weekday": "Fri",
+   "daypart": "night 19-24",
+   "hook_style": "cliffhanger",
+   "cover": "10 तारीख़ तक पैसा ख़त्म",
+   "cta": "site ending",
+   "length": "<25s",
+   "tags": [
+    "#sawaripyari",
+    "#vahana",
+    "#sanatandharma",
+    "#hindumythology",
+    "#jyotish",
+    "#bhakti",
+    "#money",
+    "#barkat",
+    "#maalakshmi",
+    "#kuber",
+    "#karz",
+    "#business",
+    "#lakshmi",
+    "#hindu",
+    "#reelsindia"
+   ]
+  },
+  "ck": {
+   "h3": {
+    "reach": 36,
+    "views": 40,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 1,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 4841,
+    "ig_reels_video_view_total_time": 183966,
+    "age_h": 19.5
+   }
+  },
+  "ins": {
+   "reach": 36,
+   "views": 40,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saved": 1,
+   "total_interactions": 2,
+   "ig_reels_avg_watch_time": 4841,
+   "ig_reels_video_view_total_time": 183966,
+   "age_h": 19.5
+  }
  },
  "p002": {
   "media_id": "17904609864396549",
@@ -47,7 +293,56 @@
   "slot": "2027-01-01T21:45:00+05:30",
   "type": "post",
   "cat": "sawari",
-  "hook": "Lord Shiva ने Bull को ही क्यों चुना?"
+  "hook": "Lord Shiva ने Bull को ही क्यों चुना?",
+  "f": {
+   "type": "post",
+   "topic": "sawari",
+   "kind": "story carousel",
+   "sawari": "-",
+   "hour": 22,
+   "weekday": "Fri",
+   "daypart": "night 19-24",
+   "hook_style": "question",
+   "cover": "",
+   "cta": "-",
+   "length": "4 slides",
+   "tags": [
+    "#sawaripyari",
+    "#vahana",
+    "#sanatandharma",
+    "#hindumythology",
+    "#jyotish",
+    "#bhakti",
+    "#hindu",
+    "#explorepage"
+   ]
+  },
+  "ck": {
+   "h3": {
+    "reach": 0,
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "profile_visits": 0,
+    "follows": 0,
+    "age_h": 19.5
+   }
+  },
+  "ins": {
+   "reach": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "profile_visits": 0,
+   "follows": 0,
+   "age_h": 19.5
+  }
  },
  "p003": {
   "media_id": "18084787505432294",
@@ -56,7 +351,56 @@
   "slot": "2027-01-02T09:30:00+05:30",
   "type": "post",
   "cat": "sawari",
-  "hook": "Lord Shiva · Rahu ने Serpent king को ही क्यों चुना?"
+  "hook": "Lord Shiva · Rahu ने Serpent king को ही क्यों चुना?",
+  "f": {
+   "type": "post",
+   "topic": "sawari",
+   "kind": "story carousel",
+   "sawari": "-",
+   "hour": 9,
+   "weekday": "Sat",
+   "daypart": "morning 6-11",
+   "hook_style": "question",
+   "cover": "",
+   "cta": "-",
+   "length": "4 slides",
+   "tags": [
+    "#sawaripyari",
+    "#vahana",
+    "#sanatandharma",
+    "#hindumythology",
+    "#jyotish",
+    "#bhakti",
+    "#hindu",
+    "#reelsindia"
+   ]
+  },
+  "ck": {
+   "h3": {
+    "reach": 0,
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "profile_visits": 1,
+    "follows": 0,
+    "age_h": 8.3
+   }
+  },
+  "ins": {
+   "reach": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "profile_visits": 1,
+   "follows": 0,
+   "age_h": 8.3
+  }
  },
  "r002": {
   "media_id": "18672778594053370",
@@ -65,7 +409,63 @@
   "slot": "2027-01-02T13:30:00+05:30",
   "type": "reel",
   "cat": "relationship",
-  "hook": "तीन साल का रिश्ता... एक मैसेज में ख़त्म।"
+  "hook": "तीन साल का रिश्ता... एक मैसेज में ख़त्म।",
+  "f": {
+   "type": "reel",
+   "topic": "relationship",
+   "kind": "reel",
+   "sawari": "parrot",
+   "hour": 13,
+   "weekday": "Sat",
+   "daypart": "midday 11-15",
+   "hook_style": "cliffhanger",
+   "cover": "एक मैसेज... सब ख़त्म",
+   "cta": "mantrit ending",
+   "length": "25-30s",
+   "tags": [
+    "#sawaripyari",
+    "#vahana",
+    "#sanatandharma",
+    "#hindumythology",
+    "#jyotish",
+    "#bhakti",
+    "#love",
+    "#breakup",
+    "#family",
+    "#trust",
+    "#dosti",
+    "#emotional",
+    "#kamadeva",
+    "#hindu",
+    "#explorepage"
+   ]
+  },
+  "ck": {
+   "h3": {
+    "reach": 0,
+    "views": 0,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 36979,
+    "ig_reels_video_view_total_time": 36979,
+    "age_h": 4.3
+   }
+  },
+  "ins": {
+   "reach": 0,
+   "views": 0,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 36979,
+   "ig_reels_video_view_total_time": 36979,
+   "age_h": 4.3
+  }
  },
  "p004": {
   "media_id": "18224738506362459",
@@ -74,6 +474,30 @@
   "slot": "2027-01-02T17:00:00+05:30",
   "type": "post",
   "cat": "sawari",
-  "hook": "Lord Vishnu ने Cosmic serpent को ही क्यों चुना?"
+  "hook": "Lord Vishnu ने Cosmic serpent को ही क्यों चुना?",
+  "f": {
+   "type": "post",
+   "topic": "sawari",
+   "kind": "story carousel",
+   "sawari": "-",
+   "hour": 17,
+   "weekday": "Sat",
+   "daypart": "evening 15-19",
+   "hook_style": "question",
+   "cover": "",
+   "cta": "-",
+   "length": "4 slides",
+   "tags": [
+    "#sawaripyari",
+    "#vahana",
+    "#sanatandharma",
+    "#hindumythology",
+    "#jyotish",
+    "#bhakti",
+    "#hindu",
+    "#explorepage"
+   ]
+  },
+  "ck": {}
  }
 }
